@@ -1,0 +1,12 @@
+|Name                 |Intent                                              |
+|---------------------|----------------------------------------------------|
+|`gain`               |Base gain                                           |
+|`gain_variance_min`  |Lower bound of gain variation (relative to `gain`)  |
+|`gain_variance_max`  |Upper bound of gain variation (relative to `gain`)  |
+|`pitch`              |Base pitch                                          |
+|`pitch_variance_min` |Lower bound of pitch variation (relative to `pitch`)|
+|`pitch_variance_max` |Upper bound of pitch variation (relative to `pitch`)|
+|`spatial`            |                                                    |
+|`spatial_size`       |                                                    |
+|`spatial_attenuation`|                                                    |
+|`spatial_factor`     |                                                    |
