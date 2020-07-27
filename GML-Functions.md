@@ -49,7 +49,7 @@
 - [`vinyl_parameter_get(name)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_get)
 - [`vinyl_parameter_get_ouput(name)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_get_ouput)
 
-*Audio Group Helpers*
+*GM Audio Group Helpers*
 
 - [`vinyl_audio_group_flush(audioGroup, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_audio_group_flush)
 - [`vinyl_audio_group_flush_all()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_audio_group_flush_all)
