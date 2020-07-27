@@ -1,6 +1,6 @@
 `vinyl_template_choice(name, source, ...)`
 
-**Returns:** [Choice](https://github.com/JujuAdams/vinyl/wiki/Choice-Template) template
+**Returns:** [Choice](https://github.com/JujuAdams/vinyl/wiki/Choice-Template) struct
 
 |Argument|Name      |Purpose|
 |--------|----------|-------|
