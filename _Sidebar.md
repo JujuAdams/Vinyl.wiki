@@ -6,13 +6,10 @@
 
 **Templates**
 
-[Choice](https://github.com/JujuAdams/vinyl/wiki/Choice-Template)
-
-[Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Template)
-
-[Multi](https://github.com/JujuAdams/vinyl/wiki/Multi-Template)
-
-[Blend](https://github.com/JujuAdams/vinyl/wiki/Blend-Template)
+- [Choice](https://github.com/JujuAdams/vinyl/wiki/Choice-Template)
+- [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Template)
+- [Multi](https://github.com/JujuAdams/vinyl/wiki/Multi-Template)
+- [Blend](https://github.com/JujuAdams/vinyl/wiki/Blend-Template)
 
 -----
 
