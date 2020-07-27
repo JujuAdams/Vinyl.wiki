@@ -1,5 +1,6 @@
 |Name                 |Intent                                              |
 |---------------------|----------------------------------------------------|
+|*Shared*             |                                                    |
 |`gain`               |Base gain                                           |
 |`gain_variance_min`  |Lower bound of gain variation (relative to `gain`)  |
 |`gain_variance_max`  |Upper bound of gain variation (relative to `gain`)  |
@@ -11,6 +12,7 @@
 |`spatial_attenuation`|                                                    |
 |`spatial_factor`     |                                                    |
 |`spatial_randomize`  |                                                    |
+|*Specific*           |                                                    |
 |`loop`               |Whether the template loops                          |
 |`loop_time_min`      |                                                    |
 |`loop_time_max`      |                                                    |
