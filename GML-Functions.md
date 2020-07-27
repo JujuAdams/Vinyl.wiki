@@ -1,18 +1,23 @@
 ### Core Scripts
 
-*Configuration*
+*Configuration and Setup*
 
 - [`__vinyl_macros()`](https://github.com/JujuAdams/vinyl/wiki/__vinyl_macros)
-
-*Initialisation*
-
 - [`vinyl_asset_gain(audioAsset, gain)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_gain)
+- [`vinyl_listener_set(x, y, [z])`](https://github.com/JujuAdams/vinyl/wiki/vinyl_listener_set)
+- [`vinyl_group(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_group)
+
+*System*
+
+- [`vinyl_tick()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_tick)
+
+*Templates*
+
 - [`vinyl_template_choice(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_choice)
 - [`vinyl_template_loop(name, loop)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop)
 - [`vinyl_template_loop_ext(name, head, loop, tail)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop_ext)
 - [`vinyl_template_multi(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_multi)
 - [`vinyl_template_blend(name, parameterName, animationCurve, source1, source2, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_blend)
-- [`vinyl_group(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_group)
 
 *Playback*
 
