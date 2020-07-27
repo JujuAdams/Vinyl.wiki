@@ -2,13 +2,11 @@
 
 -----
 
-[Randomizer](https://github.com/JujuAdams/vinyl/wiki/Randomizer)
-
-[Sequencer](https://github.com/JujuAdams/vinyl/wiki/Sequencer)
+[Choice](https://github.com/JujuAdams/vinyl/wiki/Choice)
 
 [Head-Loop-Tail](https://github.com/JujuAdams/vinyl/wiki/Head-Loop-Tail)
 
-[Blender](https://github.com/JujuAdams/vinyl/wiki/Blender)
+[Blend](https://github.com/JujuAdams/vinyl/wiki/Blend)
 
 -----
 
