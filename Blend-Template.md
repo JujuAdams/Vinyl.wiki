@@ -14,3 +14,4 @@
 |**Specific**         |                                                    |
 |`sources[]`          |Array of sources                                    |
 |`animation_curve`    |Animation curve that governs the template           |
+|`synchronize`        |                                                    |
