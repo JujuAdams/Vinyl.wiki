@@ -1,7 +1,5 @@
 |Name                 |Intent                                              |
 |---------------------|----------------------------------------------------|
-|Name                 |Intent                                              |
-|---------------------|----------------------------------------------------|
 |**Shared**           |                                                    |
 |`gain`               |Base gain                                           |
 |`gain_variance_min`  |Lower bound of gain variation (relative to `gain`)  |
