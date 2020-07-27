@@ -12,13 +12,7 @@
 |`spatial_size`       |                                                                               |
 |`spatial_attenuation`|                                                                               |
 |`spatial_factor`     |                                                                               |
-|`time_fade_in`       |                                                                               |
-|`time_fade_out`      |                                                                               |
 |**Specific**         |                                                                               |
 |`head`               |Head source                                                                    |
 |`loop`               |Loop source                                                                    |
 |`tail`               |Tail source                                                                    |
-|`time_delay_in`      |                                                                               |
-|`time_fade_in`       |                                                                               |
-|`time_delay_out`     |                                                                               |
-|`time_fade_out`      |                                                                               |
