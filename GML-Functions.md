@@ -17,6 +17,6 @@
 - [`vinyl_play_music(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_music)
 - [`vinyl_play_sound(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_sound)
 - [`vinyl_play_ambience(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_ambience)
-- [`vinyl_play_ext(source, bus)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_ext)
+- [`vinyl_play_ext(source, busName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_ext)
 - [`vinyl_parameter_set(name, value, time)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_set)
 - [`vinyl_parameter_get(name, value)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_get)
