@@ -3,18 +3,13 @@
 *Configuration and Setup*
 
 - [`__vinyl_macros()`](https://github.com/JujuAdams/vinyl/wiki/__vinyl_macros)
+- [`vinyl_asset_gain(audioAsset, gain)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_gain)
+- [`vinyl_asset_split(audioAsset, time1, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_split)
 
 *System*
 
 - [`vinyl_group(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_group)
 - [`vinyl_tick()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_tick)
-
-*Asset Modification*
-
-- [`vinyl_asset_gain(audioAsset, gain)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_gain)
-- [`vinyl_asset_split(audioAsset, time1, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_split)
-- [`vinyl_asset_trigger_create(source, newSourceName, time, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_trigger_create)
-- [`vinyl_asset_trigger_destroy(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_trigger_destroy)
 
 *Templates*
 
@@ -23,6 +18,8 @@
 - [`vinyl_template_loop_ext(name, head, loop, tail)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop_ext)
 - [`vinyl_template_multi(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_multi)
 - [`vinyl_template_blend(name, parameterName, animationCurve, source1, source2, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_blend)
+- [`vinyl_trigger_create(source, newSourceName, time, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_trigger_create)
+- [`vinyl_trigger_destroy(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_trigger_destroy)
 
 *Playback*
 
