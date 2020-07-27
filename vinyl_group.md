@@ -1,6 +1,6 @@
 `vinyl_group(name)`
 
-**Returns:** N/A (`undefined`)
+**Returns:** [Group](https://github.com/JujuAdams/vinyl/wiki/Group) struct
 
 |Argument|Name            |Purpose|
 |--------|----------------|-------|
