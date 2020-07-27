@@ -9,4 +9,4 @@
 |[2]     |`[source]`|       |
 |...     |...       |...    |
 
-Defines a [Multi](https://github.com/JujuAdams/vinyl/wiki/Multi) template.
+Defines a [Multi](https://github.com/JujuAdams/vinyl/wiki/Multi-Template) template.
