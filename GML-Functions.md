@@ -17,11 +17,17 @@
 *Playback*
 
 - [`vinyl_play(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play)
-- [`vinyl_play_at(source, x, y, [z])`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_ext)
 - [`vinyl_is_playing(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_playing)
 - [`vinyl_stop(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop)
 - [`vinyl_stop_group(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop_group)
 - [`vinyl_stop_all(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop_all)
+
+*Spatial Audio*
+
+- [`vinyl_listener_set(x, y, [z])`](https://github.com/JujuAdams/vinyl/wiki/vinyl_listener_set)
+- [`vinyl_listener_get()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_listener_get)
+- [`vinyl_play_on(source, emitter)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_on)
+- [`vinyl_play_at(source, x, y, [z])`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_at)
 
 *Parameters*
 
