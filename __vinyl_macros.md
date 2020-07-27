@@ -1,6 +1,6 @@
 `__vinyl_macros()`
 
-**Returns:** N/A (`0`)
+**Returns:** N/A (`undefined`)
 
 |Argument|Name|Purpose|
 |--------|----|-------|
