@@ -9,4 +9,5 @@
 |2       |`animationCurve`|       |
 |3       |`source1`       |       |
 |4       |`source2`       |       |
+|[5]     |`[source3]`     |       |
 |...     |...             |...    |
