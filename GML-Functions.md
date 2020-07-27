@@ -25,8 +25,9 @@
 
 *Parameters*
 
-- [`vinyl_parameter_set(name, value, time, [animationCurve])`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_set)
-- [`vinyl_parameter_get(name, value)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_get)
+- [`vinyl_parameter_set(name, inputValue, time, [animationCurve])`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_set)
+- [`vinyl_parameter_get(name)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_get)
+- [`vinyl_parameter_get_ouput(name)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_get_ouput)
 
 *Audio Group Helpers*
 
