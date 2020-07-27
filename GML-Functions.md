@@ -24,8 +24,10 @@
 *Playback*
 
 - [`vinyl_play(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play)
-- [`vinyl_is_playing(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_playing)
-- [`vinyl_position(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_position)
+- [`vinyl_has_stopped(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_has_stopped)
+- [`vinyl_position_get(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_position)
+- [`vinyl_pause(soundInstance, state)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_pause)
+- [`vinyl_is_paused(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_paused)
 - [`vinyl_stop(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop)
 - [`vinyl_stop_group(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop_group)
 - [`vinyl_stop_all(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop_all)
