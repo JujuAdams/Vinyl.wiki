@@ -11,3 +11,5 @@
 |`spatial_size`       |                                                    |
 |`spatial_attenuation`|                                                    |
 |`spatial_factor`     |                                                    |
+|**Specific**         |                                                    |
+|`sources[]`          |Array of sources                                    |
