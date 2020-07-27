@@ -1,6 +1,6 @@
 `vinyl_asset_gain(asset, gain)`
 
-**Returns:** N/A (`0`)
+**Returns:** N/A (`undefined`)
 
 |Argument|Name   |Purpose|
 |--------|-------|-------|
