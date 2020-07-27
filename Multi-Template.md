@@ -12,6 +12,8 @@
 |`spatial_size`       |                                                                               |
 |`spatial_attenuation`|                                                                               |
 |`spatial_factor`     |                                                                               |
+|`time_fade_in`       |                                                                               |
+|`time_fade_out`      |                                                                               |
 |**Specific**         |                                                                               |
 |`sources[]`          |Array of sources                                                               |
 |`source_gain[]`      |                                                                               |
