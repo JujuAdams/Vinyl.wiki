@@ -12,4 +12,4 @@
 |[5]     |`[source3]`     |       |
 |...     |...             |...    |
 
-Defines a [Blend](https://github.com/JujuAdams/vinyl/wiki/Blend) template.
+Defines a [Blend](https://github.com/JujuAdams/vinyl/wiki/Blend-Template) template.
