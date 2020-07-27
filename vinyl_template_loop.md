@@ -9,4 +9,4 @@
 |0       |`loop`|       |
 |1       |`tail`|       |
 
-Defines a [Head-Loop-Tail](https://github.com/JujuAdams/vinyl/wiki/Loop-Template) template.
+Defines a [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Template) template.
