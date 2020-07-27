@@ -4,7 +4,6 @@
 
 - [`__vinyl_macros()`](https://github.com/JujuAdams/vinyl/wiki/__vinyl_macros)
 - [`vinyl_asset_gain(audioAsset, gain)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_gain)
-- [`vinyl_listener_set(x, y, [z])`](https://github.com/JujuAdams/vinyl/wiki/vinyl_listener_set)
 - [`vinyl_group(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_group)
 
 *System*
