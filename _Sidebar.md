@@ -6,6 +6,8 @@
 
 [Head-Loop-Tail](https://github.com/JujuAdams/vinyl/wiki/Head-Loop-Tail)
 
+[Multi](https://github.com/JujuAdams/vinyl/wiki/Multi)
+
 [Blend](https://github.com/JujuAdams/vinyl/wiki/Blend)
 
 -----
