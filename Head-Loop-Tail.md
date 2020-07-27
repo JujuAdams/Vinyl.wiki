@@ -11,3 +11,8 @@
 |`spatial_size`       |                                                    |
 |`spatial_attenuation`|                                                    |
 |`spatial_factor`     |                                                    |
+|**Specific**         |                                                    |
+|`time_delay_in`      |                                                    |
+|`time_fade_in`       |                                                    |
+|`time_delay_out`     |                                                    |
+|`time_fade_out`      |                                                    |
