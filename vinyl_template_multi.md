@@ -1,6 +1,6 @@
 `vinyl_template_multi(name, source, ...)`
 
-**Returns:** N/A (`undefined`)
+**Returns:** [Multi](https://github.com/JujuAdams/vinyl/wiki/Multi-Template) struct
 
 |Argument|Name      |Purpose|
 |--------|----------|-------|
