@@ -13,3 +13,4 @@
 |`spatial_factor`     |                                                    |
 |**Specific**         |                                                    |
 |`sources[]`          |Array of sources                                    |
+|`source_gain[]`      |                                                    |
