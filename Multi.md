@@ -11,3 +11,5 @@
 |`spatial_size`       |                                                    |
 |`spatial_attenuation`|                                                    |
 |`spatial_factor`     |                                                    |
+
+Defines a [Multi](https://github.com/JujuAdams/vinyl/wiki/Multi) template.
