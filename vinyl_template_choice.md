@@ -1,6 +1,6 @@
 `vinyl_template_choice(name, source, ...)`
 
-**Returns:** N/A (`undefined`)
+**Returns:** [Choice](https://github.com/JujuAdams/vinyl/wiki/Choice-Template) template
 
 |Argument|Name      |Purpose|
 |--------|----------|-------|
