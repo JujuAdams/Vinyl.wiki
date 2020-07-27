@@ -30,7 +30,8 @@
 
 *Audio Group Helpers*
 
-- [`vinyl_audio_group_flush()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_audio_group_flush)
+- [`vinyl_audio_group_flush(audioGroup, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_audio_group_flush)
+- [`vinyl_audio_group_flush_all()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_audio_group_flush_all)
 - [`vinyl_audio_group_fetch(audioGroup, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_audio_group_fetch)
 - [`vinyl_audio_group_commit()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_audio_group_commit)
 - [`vinyl_audio_group_get_progress()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_audio_group_get_progress)
