@@ -12,6 +12,7 @@
 |`spatial_attenuation`|                                                    |
 |`spatial_factor`     |                                                    |
 |**Specific**         |                                                    |
+|`sources[]`          |Array of sources                                    |
 |`loop`               |Whether the template loops                          |
 |`loop_time_min`      |                                                    |
 |`loop_time_max`      |                                                    |
