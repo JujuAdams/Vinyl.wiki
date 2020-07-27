@@ -14,3 +14,4 @@
 |**Specific**         |                                                    |
 |`sources[]`          |Array of sources                                    |
 |`source_gain[]`      |                                                    |
+|`synchronize`        |                                                    |
