@@ -6,7 +6,7 @@
 |--------|------|-------|
 |0       |`name`|       |
 |1       |`head`|       |
-|0       |`loop`|       |
-|1       |`tail`|       |
+|2       |`loop`|       |
+|3       |`tail`|       |
 
 Defines a [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Template) template.
