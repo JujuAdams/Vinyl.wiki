@@ -6,6 +6,6 @@
 
 [Randomizer](https://github.com/JujuAdams/vinyl/wiki/Randomizer)
 
-[Head-Loop-Tail](https://github.com/JujuAdams/vinyl/wiki/Head-Loop-Tail)
+[Head-Loop-Tail](https://github.com/JujuAdams/vinyl/wiki/Head%2dLoop%2dTail)
 
 [Blender](https://github.com/JujuAdams/vinyl/wiki/Blender)
