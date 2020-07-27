@@ -1,6 +1,6 @@
 `vinyl_template_loop(name, loop)`
 
-**Returns:** N/A (`undefined`)
+**Returns:** [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Template) struct
 
 |Argument|Name  |Purpose|
 |--------|------|-------|
