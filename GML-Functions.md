@@ -12,7 +12,7 @@
 - [`vinyl_template_loop_ext(name, head, loop, tail)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop_ext)
 - [`vinyl_template_multi(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_multi)
 - [`vinyl_template_blend(name, parameterName, animationCurve, source1, source2, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_blend)
-- [`vinyl_group(name)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_group)
+- [`vinyl_group(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_group)
 
 *Playback*
 
