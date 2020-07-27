@@ -2,9 +2,9 @@
 
 -----
 
-[Choice Template](https://github.com/JujuAdams/vinyl/wiki/Choice-Template)
-
 [Loop Template](https://github.com/JujuAdams/vinyl/wiki/Loop-Template)
+
+[Choice Template](https://github.com/JujuAdams/vinyl/wiki/Choice-Template)
 
 [Multi Template](https://github.com/JujuAdams/vinyl/wiki/Multi-Template)
 
