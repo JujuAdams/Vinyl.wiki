@@ -8,3 +8,5 @@
 |1       |`source`  |       |
 |[2]     |`[source]`|       |
 |...     |...       |...    |
+
+Defines a [Multi](https://github.com/JujuAdams/vinyl/wiki/Multi) template.
