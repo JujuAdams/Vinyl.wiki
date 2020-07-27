@@ -11,9 +11,9 @@
 |`spatial_size`       |                                                    |
 |`spatial_attenuation`|                                                    |
 |`spatial_factor`     |                                                    |
-|`spatial_randomize`  |                                                    |
 |**Specific**         |                                                    |
 |`loop`               |Whether the template loops                          |
 |`loop_time_min`      |                                                    |
 |`loop_time_max`      |                                                    |
 |`sequence`           |                                                    |
+|`spatial_randomize`  |                                                    |
