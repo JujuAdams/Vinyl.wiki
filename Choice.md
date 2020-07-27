@@ -10,7 +10,7 @@
 |`spatial_size`       |                                                    |
 |`spatial_attenuation`|                                                    |
 |`spatial_factor`     |                                                    |
-|`loop`               |Whether the randomizer loops                        |
+|`loop`               |Whether the template loops                          |
 |`loop_time_min`      |                                                    |
 |`loop_time_max`      |                                                    |
 |`sequence`           |                                                    |
