@@ -14,6 +14,9 @@
 
 *Playback*
 
-- [`vinyl_play(name/asset)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play)
+- [`vinyl_play_music(name/asset)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_music)
+- [`vinyl_play_sound(name/asset)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_sound)
+- [`vinyl_play_ambience(name/asset)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_ambience)
+- [`vinyl_play_ext(name/asset, bus)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_ext)
 - [`vinyl_parameter_set(name, value, time)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_set)
 - [`vinyl_parameter_get(name, value)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_get)
