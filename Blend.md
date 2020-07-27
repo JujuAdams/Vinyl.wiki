@@ -11,5 +11,3 @@
 |`spatial_size`       |                                                    |
 |`spatial_attenuation`|                                                    |
 |`spatial_factor`     |                                                    |
-
-Defines a [Blend](https://github.com/JujuAdams/vinyl/wiki/Blend) template.
