@@ -11,5 +11,3 @@
 |`spatial_size`       |                                                    |
 |`spatial_attenuation`|                                                    |
 |`spatial_factor`     |                                                    |
-|**Specific**         |                                                    |
-|`child_gain[]`       |Array of child gains for each associated source     |
