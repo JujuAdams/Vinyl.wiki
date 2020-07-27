@@ -18,11 +18,13 @@
 - [`vinyl_template_loop_ext(name, head, loop, tail)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop_ext)
 - [`vinyl_template_multi(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_multi)
 - [`vinyl_template_blend(name, parameterName, animationCurve, source1, source2, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_blend)
+- [`vinyl_template_trigger(name, source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop)
 
 *Playback*
 
 - [`vinyl_play(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play)
 - [`vinyl_is_playing(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_playing)
+- [`vinyl_position(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_position)
 - [`vinyl_stop(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop)
 - [`vinyl_stop_group(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop_group)
 - [`vinyl_stop_all(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop_all)
