@@ -1,4 +1,4 @@
-`vinyl_template_hlt(name, head, loop, tail)`
+`vinyl_template_loop(name, head, loop, tail)`
 
 **Returns:** N/A (`undefined`)
 
@@ -9,4 +9,4 @@
 |0       |`loop`|       |
 |1       |`tail`|       |
 
-Defines a [Head-Loop-Tail](https://github.com/JujuAdams/vinyl/wiki/Head-Loop-Tail) template.
+Defines a [Head-Loop-Tail](https://github.com/JujuAdams/vinyl/wiki/Loop-Template) template.
