@@ -11,3 +11,6 @@
 |`spatial_size`       |                                                    |
 |`spatial_attenuation`|                                                    |
 |`spatial_factor`     |                                                    |
+|**Specific**         |                                                    |
+|`sources[]`          |Array of sources                                    |
+|`animation_curve`    |Animation curve that governs the template           |
