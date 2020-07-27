@@ -21,5 +21,8 @@
 - [`vinyl_stop(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop)
 - [`vinyl_stop_group(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop_group)
 - [`vinyl_stop_all(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop_all)
+
+*Parameters*
+
 - [`vinyl_parameter_set(name, value, time)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_set)
 - [`vinyl_parameter_get(name, value)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_get)
