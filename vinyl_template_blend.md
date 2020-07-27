@@ -1,6 +1,6 @@
 `vinyl_template_blend(name, parameterName, animationCurve, source1, source2, ...)`
 
-**Returns:** N/A (`undefined`)
+**Returns:** [Blend](https://github.com/JujuAdams/vinyl/wiki/Blend-Template) struct
 
 |Argument|Name            |Purpose|
 |--------|----------------|-------|
