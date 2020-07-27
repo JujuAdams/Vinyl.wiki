@@ -4,7 +4,7 @@
 
 [Choice](https://github.com/JujuAdams/vinyl/wiki/Choice-Template)
 
-[Head-Loop-Tail](https://github.com/JujuAdams/vinyl/wiki/Loop-Template)
+[Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Template)
 
 [Multi](https://github.com/JujuAdams/vinyl/wiki/Multi-Template)
 
