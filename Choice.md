@@ -6,11 +6,11 @@
 |`pitch`              |Base pitch                                          |
 |`pitch_variance_min` |Lower bound of pitch variation (relative to `pitch`)|
 |`pitch_variance_max` |Upper bound of pitch variation (relative to `pitch`)|
-|`loop`               |Whether the randomizer loops                        |
-|`loop_time_min`      |                                                    |
-|`loop_time_max`      |                                                    |
-|`sequence`           |                                                    |
 |`spatial`            |                                                    |
 |`spatial_size`       |                                                    |
 |`spatial_attenuation`|                                                    |
 |`spatial_factor`     |                                                    |
+|`loop`               |Whether the randomizer loops                        |
+|`loop_time_min`      |                                                    |
+|`loop_time_max`      |                                                    |
+|`sequence`           |                                                    |
