@@ -7,7 +7,7 @@
 *Initialisation*
 
 - [`vinyl_asset_gain(asset, gain)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_gain)
-- [`vinyl_template_randomize(name, asset, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_choice)
+- [`vinyl_template_randomizer(name, asset, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_choice)
 - [`vinyl_template_hlt(name, head, loop, tail)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop)
 - [`vinyl_template_blend(name, animationCurve, asset1, asset2, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_blend)
 
