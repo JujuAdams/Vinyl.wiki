@@ -14,9 +14,10 @@
 
 *Playback*
 
-- [`vinyl_play_sound(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_sound)
-- [`vinyl_play_music(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_music)
-- [`vinyl_play_ambience(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_ambience)
-- [`vinyl_play_ext(source, busName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_ext)
+- [`vinyl_play(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play)
+- [`vinyl_play_ext(source, groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play_ext)
+- [`vinyl_stop(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop)
+- [`vinyl_stop_group(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop_group)
+- [`vinyl_stop_all(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop_all)
 - [`vinyl_parameter_set(name, value, time)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_set)
 - [`vinyl_parameter_get(name, value)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_parameter_get)
