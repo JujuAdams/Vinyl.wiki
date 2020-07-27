@@ -8,3 +8,5 @@
 |1       |`head`|       |
 |0       |`loop`|       |
 |1       |`tail`|       |
+
+Defines a [Head-Loop-Tail](https://github.com/JujuAdams/vinyl/wiki/Head-Loop-Tail) template.
