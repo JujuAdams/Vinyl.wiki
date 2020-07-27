@@ -1,6 +1,6 @@
 ### Core Scripts
 
-*Configuration and Setup*
+*Configuration*
 
 - [`__vinyl_macros()`](https://github.com/JujuAdams/vinyl/wiki/__vinyl_macros)
 - [`vinyl_asset_gain(audioAsset, gain)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_gain)
