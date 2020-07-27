@@ -9,4 +9,4 @@
 |[2]     |`[source]`|       |
 |...     |...       |...    |
 
-Defines a [Choice](https://github.com/JujuAdams/vinyl/wiki/Choice) template.
+Defines a [Choice](https://github.com/JujuAdams/vinyl/wiki/Choice-Template) template.
