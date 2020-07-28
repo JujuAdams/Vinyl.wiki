@@ -8,7 +8,9 @@
 
 *System*
 
-- [`vinyl_tick()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_tick)
+- [`vinyl_system_tick()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_tick)
+- [`vinyl_system_export()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_export)
+- [`vinyl_system_import(string)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_import)
 
 *Templates*
 
