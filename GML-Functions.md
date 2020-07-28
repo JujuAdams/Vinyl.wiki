@@ -16,7 +16,7 @@
 
 - [`vinyl_template_loop(name, loop)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop)
 - [`vinyl_template_loop_ext(name, head, loop, tail)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop_ext)
-- [`vinyl_template_randomizer(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_randomizer)
+- [`vinyl_template_randomize(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_randomize)
 - [`vinyl_template_queue(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_queue)
 - [`vinyl_template_multi(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_multi)
 - [`vinyl_template_blend(name, parameterName, animationCurve, source1, source2, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_blend)
