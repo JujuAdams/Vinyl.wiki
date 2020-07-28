@@ -5,3 +5,5 @@
 |Argument|Name|Purpose|
 |--------|----|-------|
 |None    |    |       |
+
+The function is intended to be used in conjunction with [`vinyl_system_import()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_import)
