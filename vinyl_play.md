@@ -1,4 +1,4 @@
-`vinyl_play(soundInstance/group)`
+`vinyl_stop(soundInstance/group)`
 
 **Returns:** N/A (`undefined`)
 
