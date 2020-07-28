@@ -6,6 +6,6 @@
 |--------|---------------|-------|
 |0       |`source`       |       |
 |1       |`newSourceName`|       |
-|2       |`time`|        |       |
+|2       |`time`         |       |
 |3       |`scope`        |       |
 |4       |`function`     |       |
