@@ -6,6 +6,8 @@
 
 [Choice Template](https://github.com/JujuAdams/vinyl/wiki/Choice-Template)
 
+[Sequence Template](https://github.com/JujuAdams/vinyl/wiki/Sequence-Template)
+
 [Multi Template](https://github.com/JujuAdams/vinyl/wiki/Multi-Template)
 
 [Blend Template](https://github.com/JujuAdams/vinyl/wiki/Blend-Template)
