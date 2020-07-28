@@ -37,9 +37,9 @@
 
 *Triggers*
 
-- [`vinyl_trigger_create(source, newSourceName, time, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_trigger_create)
-- [`vinyl_trigger_create_bpm(source, newSourceName, offset, bpm, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_trigger_create)
-- [`vinyl_trigger_destroy(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_trigger_destroy)
+- [`vinyl_trigger_create(source, newSourceName, time, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_trigger_create)
+- [`vinyl_trigger_create_bpm(source, newSourceName, offset, bpm, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_trigger_create)
+- [`vinyl_trigger_destroy(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_trigger_destroy)
 
 *Spatial Audio*
 
