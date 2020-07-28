@@ -1,15 +1,11 @@
-`vinyl_asset_trigger_create(name, parameterName, animationCurve, source1, source2, ...)`
+`vinyl_trigger_create(source, newSourceName, time, scope, function)`
 
-**Returns:** [Blend](https://github.com/JujuAdams/vinyl/wiki/Blend-Template) struct
+**Returns:** N/A (`undefined`)
 
-|Argument|Name            |Purpose|
-|--------|----------------|-------|
-|0       |`name`          |       |
-|1       |`parameterName` |       |
-|2       |`animationCurve`|       |
-|3       |`source1`       |       |
-|4       |`source2`       |       |
-|[5]     |`[source3]`     |       |
-|...     |...             |...    |
-
-Defines a [Blend](https://github.com/JujuAdams/vinyl/wiki/Blend-Template) template.
+|Argument|Name           |Purpose|
+|--------|---------------|-------|
+|0       |`source`       |       |
+|1       |`newSourceName`|       |
+|2       |`time`|        |       |
+|3       |`scope`        |       |
+|4       |`function`     |       |
