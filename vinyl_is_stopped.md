@@ -1,4 +1,4 @@
-vinyl_is_stopped(soundInstance/group)`
+`vinyl_is_stopped(soundInstance/group)`
 
 **Returns:** Whether the sound has been stopped (boolean)
 
