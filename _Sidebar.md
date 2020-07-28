@@ -6,7 +6,7 @@
 
 [Choice Template](https://github.com/JujuAdams/vinyl/wiki/Choice-Template)
 
-[Sequence Template](https://github.com/JujuAdams/vinyl/wiki/Sequence-Template)
+[Queue Template](https://github.com/JujuAdams/vinyl/wiki/Queue-Template)
 
 [Multi Template](https://github.com/JujuAdams/vinyl/wiki/Multi-Template)
 
