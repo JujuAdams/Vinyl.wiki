@@ -37,7 +37,8 @@
 
 *Groups*
 
-- [`vinyl_group(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_group)
+- [`vinyl_group_create(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_group_create)
+- [`vinyl_group_destroy(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_group_destroy)
 
 *Spatial Audio*
 
