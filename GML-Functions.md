@@ -28,8 +28,6 @@
 - [`vinyl_is_stopped(soundInstance/group)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopped)
 - [`vinyl_pause(soundInstance/group, state)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_pause)
 - [`vinyl_is_paused(soundInstance/group)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_paused)
-- [`vinyl_position_get(soundInstance)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_position)
-- [`vinyl_jump(soundInstance, nextSource)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_jump)
 
 *Groups*
 
