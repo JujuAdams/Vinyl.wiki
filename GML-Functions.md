@@ -20,9 +20,6 @@
 - [`vinyl_template_sequence(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_sequence)
 - [`vinyl_template_multi(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_multi)
 - [`vinyl_template_blend(name, parameterName, animationCurve, source1, source2, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_blend)
-- [`vinyl_trigger_create(source, newSourceName, time, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_trigger_create)
-- [`vinyl_trigger_create_bpm(source, newSourceName, offset, bpm, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_trigger_create)
-- [`vinyl_trigger_destroy(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_trigger_destroy)
 
 *Playback*
 
@@ -39,6 +36,12 @@
 
 - [`vinyl_group_create(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_group_create)
 - [`vinyl_group_destroy(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_group_destroy)
+
+*Triggers*
+
+- [`vinyl_trigger_create(source, newSourceName, time, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_trigger_create)
+- [`vinyl_trigger_create_bpm(source, newSourceName, offset, bpm, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_trigger_create)
+- [`vinyl_trigger_destroy(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_trigger_destroy)
 
 *Spatial Audio*
 
