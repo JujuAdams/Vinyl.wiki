@@ -17,9 +17,17 @@
 - [`vinyl_template_loop(name, loop)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop)
 - [`vinyl_template_loop_ext(name, head, loop, tail)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop_ext)
 - [`vinyl_template_choice(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_choice)
-- [`vinyl_template_sequence(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_sequence)
+- [`vinyl_template_queue(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_queue)
 - [`vinyl_template_multi(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_multi)
 - [`vinyl_template_blend(name, parameterName, animationCurve, source1, source2, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_blend)
+
+*Queue Management*
+
+- [`vinyl_queue_push(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_queue_push)
+- [`vinyl_queue_pop(name, [count])`](https://github.com/JujuAdams/vinyl/wiki/vinyl_queue_pop)
+- [`vinyl_queue_insert(name, index, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_queue_insert)
+- [`vinyl_queue_delete(name, index)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_queue_delete)
+- [`vinyl_queue_get_last(name)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_queue_get_last)
 
 *Playback*
 
