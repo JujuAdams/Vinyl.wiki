@@ -4,7 +4,7 @@
 
 [Loop Template](https://github.com/JujuAdams/vinyl/wiki/Loop-Template)
 
-[Choice Template](https://github.com/JujuAdams/vinyl/wiki/Choice-Template)
+[Randomizer Template](https://github.com/JujuAdams/vinyl/wiki/Randomizer-Template)
 
 [Queue Template](https://github.com/JujuAdams/vinyl/wiki/Queue-Template)
 
