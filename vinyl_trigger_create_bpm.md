@@ -7,6 +7,6 @@
 |0       |`source`       |       |
 |1       |`newSourceName`|       |
 |2       |`offset`       |       |
-|2       |`bpm`          |       |
-|3       |`scope`        |       |
-|4       |`function`     |       |
+|3       |`bpm`          |       |
+|4       |`scope`        |       |
+|5       |`function`     |       |
