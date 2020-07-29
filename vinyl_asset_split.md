@@ -1,3 +1,5 @@
+**This function represents planned features for phase 2 of production.**
+
 `vinyl_asset_split(name, time1, ...)`
 
 **Returns:** N/A (`undefined`)
