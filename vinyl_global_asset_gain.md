@@ -1,4 +1,4 @@
-`vinyl_asset_gain(asset, gain)`
+`vinyl_global_asset_gain(asset, gain)`
 
 **Returns:** N/A (`undefined`)
 
