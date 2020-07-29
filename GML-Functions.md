@@ -1,7 +1,6 @@
 *Configuration*
 
 - [`__vinyl_macros()`](https://github.com/JujuAdams/vinyl/wiki/__vinyl_macros)
-- [`vinyl_asset_gain(audioAsset, gain)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_gain)
 
 *System*
 
@@ -11,6 +10,7 @@
 
 *Templates*
 
+- [`vinyl_template(name, asset)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template)
 - [`vinyl_template_loop(name, loop)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop)
 - [`vinyl_template_loop_ext(name, head, loop, tail)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop_ext)
 - [`vinyl_template_randomize(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_randomize)
