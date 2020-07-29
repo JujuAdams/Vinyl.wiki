@@ -6,7 +6,6 @@
 *System*
 
 - [`vinyl_system_end_step()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_end_step)
-- [`vinyl_system_max_gain(gain)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_max_gain)
 
 *Templates*
 
