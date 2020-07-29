@@ -4,7 +4,7 @@ Busses can be nested inside each other. If the parent buss has its gain increase
 
 A [templates](https://github.com/JujuAdams/vinyl/wiki/Template) can have its `buss` property set so that any sound instances that are created using that template are automatically played in a specific buss.
 
-Busses are created using [`vinyl_buss_create()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_create) and can be retrieved with [`vinyl_buss_get()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_get). Busses are intended to be set up once at the start of the game and not deleted thereafter.
+Busses are created using [`vinyl_buss_create()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_create) and can be retrieved with [`vinyl_buss_get()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_get). Busses are intended to be set up once at the start of the game and not deleted thereafter. The `"master"` buss is a special case and always exists.
 
 &nbsp;
 
