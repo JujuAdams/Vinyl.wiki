@@ -4,6 +4,10 @@ Busses can be nested inside each other. If the parent buss has its gain increase
 
 A [templates](https://github.com/JujuAdams/vinyl/wiki/Template) can have its `buss` property set so that any sound instances that are created using that template are automatically played in a specific buss.
 
+&nbsp;
+
+*Buss Properties:*
+
 |Name            |Intent                                                                       |
 |----------------|-----------------------------------------------------------------------------|
 |`gain`          |The multiplicative gain value applied to all child sound instances and busses|
