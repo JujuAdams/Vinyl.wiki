@@ -1,0 +1,1 @@
+A **Sound Instance** is a struct that Vinyl creates to keep track of what audio is playing, and what rules that audio playback should follow.
