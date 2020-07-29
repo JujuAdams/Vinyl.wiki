@@ -1,4 +1,4 @@
-**This functions represent planned features for phase 2 of production.**
+**These functions represent planned features for phase 2 of production.**
 
 *Configuration*
 
