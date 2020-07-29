@@ -4,4 +4,4 @@
 
 |Argument|Name                |Purpose                                                                                                                            |
 |--------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-|0       |`soundInstance/buss`|Sound to target. If a bussis specified, this function will return `true` only if *all* child sounds/busses have been stopped.|
+|0       |`soundInstance/buss`|Sound to target. If a buss is specified, this function will return `true` only if *all* child sounds/busses have been stopped.|
