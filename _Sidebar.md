@@ -2,6 +2,8 @@
 
 -----
 
+[Sound Instance](https://github.com/JujuAdams/vinyl/wiki/Sound-Instance)
+
 [Loop Template](https://github.com/JujuAdams/vinyl/wiki/Loop-Template)
 
 [Random Template](https://github.com/JujuAdams/vinyl/wiki/Random-Template)
