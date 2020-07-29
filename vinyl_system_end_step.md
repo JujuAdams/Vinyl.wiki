@@ -1,4 +1,4 @@
-`vinyl_system_tick()`
+`vinyl_system_end_step()`
 
 **Returns:** N/A (`undefined`)
 
