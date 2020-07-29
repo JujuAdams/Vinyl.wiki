@@ -4,6 +4,11 @@
 
 - [`vinyl_asset_split(audioAsset, time1, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_split)
 
+*System*
+
+- [`vinyl_system_export()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_export)
+- [`vinyl_system_import(string)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_import)
+
 *Playback*
 
 - [`vinyl_pause(soundInstance/group, state)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_pause)
