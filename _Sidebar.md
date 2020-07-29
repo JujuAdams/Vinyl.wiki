@@ -25,5 +25,3 @@
 [Queue](https://github.com/JujuAdams/vinyl/wiki/Queue-Template)
 
 [Multi](https://github.com/JujuAdams/vinyl/wiki/Multi-Template)
-
-[Blend](https://github.com/JujuAdams/vinyl/wiki/Blend-Template)
