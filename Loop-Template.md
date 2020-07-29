@@ -8,6 +8,10 @@ The following combinations of sources are valid:
 3. `loop + tail`
 4. `head + loop + tail`
 
+&nbsp;
+
+*Loop Properties:*
+
 |Name                 |Intent                                                                         |
 |---------------------|-------------------------------------------------------------------------------|
 |**Shared**           |                                                                               |
