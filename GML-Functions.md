@@ -1,7 +1,7 @@
 *Configuration*
 
 - [`__vinyl_macros()`](https://github.com/JujuAdams/vinyl/wiki/__vinyl_macros)
-- [`vinyl_global_asset_gain(asset, gain)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_gain)
+- [`vinyl_global_asset_gain(asset, gain)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_global_asset_gain)
 
 *System*
 
