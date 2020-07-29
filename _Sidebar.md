@@ -12,7 +12,7 @@
 
 [Blend Template](https://github.com/JujuAdams/vinyl/wiki/Blend-Template)
 
-[Group](https://github.com/JujuAdams/vinyl/wiki/Group)
+[Buss](https://github.com/JujuAdams/vinyl/wiki/Buss)
 
 -----
 
