@@ -2,6 +2,10 @@ A **Random** template has no fixed number of input sources, but it must have at 
 
 The `loop` property determines whether Random sound instances will play their randomized audio indefinitely once playback has started. Gain and pitch will be re-randomized for every new source played by a Random sound instance.
 
+&nbsp;
+
+*Random Properties:*
+
 |Name                 |Intent                                                                         |
 |---------------------|-------------------------------------------------------------------------------|
 |**Shared**           |                                                                               |
