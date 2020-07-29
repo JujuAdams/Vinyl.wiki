@@ -1,3 +1,5 @@
+**This function represents planned features for phase 2 of production.**
+
 `vinyl_play_at(source, x, y, [z])`
 
 **Returns:** [Sound instance](https://github.com/JujuAdams/Vinyl/wiki/Sound-Instance) struct
