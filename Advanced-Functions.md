@@ -1,3 +1,5 @@
+**This functions represent planned features for phase 2 of production.**
+
 *Triggers*
 
 - [`vinyl_trigger_create(source, newSourceName, time, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_trigger_create)
