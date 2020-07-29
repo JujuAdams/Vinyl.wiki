@@ -1,3 +1,5 @@
+**This function represents planned features for phase 2 of production.**
+
 `vinyl_is_paused(soundInstance/group)`
 
 **Returns:** Whether the sound has been paused (boolean)
