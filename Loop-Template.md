@@ -1,6 +1,6 @@
 A **Loop** template has three input sources: a *head*, a *loop*, and a *tail*.
 
-When a Loop template is played using [`vinyl_play()`](https://github.com/JujuAdams/Vinyl/wiki/vinyl_play), a new [sound instance](https://github.com/JujuAdams/Vinyl/wiki/Sound-Instance) is created. The sound instance will first play the `head` source. Once the `head` source has finished playing (or if none exists) then the `loop` source will play. The `loop` source will be looped indefinitely until [`vinyl_stop()`](https://github.com/JujuAdams/Vinyl/wiki/vinyl_stop) is called, targeting the sound instance.
+When a Loop template is played using [`vinyl_play()`](https://github.com/JujuAdams/Vinyl/wiki/vinyl_play), a new [sound instance](https://github.com/JujuAdams/Vinyl/wiki/Sound-Instance) is created. The sound instance will first play the `head` source. Once the `head` source has finished playing (or if none exists) then the `loop` source will play. The `loop` source will be looped indefinitely until [`vinyl_stop()`](https://github.com/JujuAdams/Vinyl/wiki/vinyl_stop) is called targeting the sound instance. After the sound instance has been directed to stop playing, the sound instance will play the `tail` source at the end of the next loop of the `loop` source.
 
 The following combinations of sources are valid:
 1. `loop`
