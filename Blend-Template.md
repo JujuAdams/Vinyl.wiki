@@ -1,3 +1,5 @@
+**This template represents planned features for phase 2 of production.**
+
 |Name                 |Intent                                                                         |
 |---------------------|-------------------------------------------------------------------------------|
 |**Shared**           |                                                                               |
