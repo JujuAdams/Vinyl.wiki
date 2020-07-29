@@ -31,8 +31,8 @@
 
 *Busses*
 
-- [`vinyl_buss_create(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_create)
-- [`vinyl_buss_destroy(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_destroy)
+- [`vinyl_buss_create(bussName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_create)
+- [`vinyl_buss_destroy(bussName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_destroy)
 
 *Triggers*
 
