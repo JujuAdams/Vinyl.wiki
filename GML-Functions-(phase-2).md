@@ -15,6 +15,10 @@
 - [`vinyl_pause(soundInstance/group, state)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_pause)
 - [`vinyl_is_paused(soundInstance/group)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_paused)
 
+*Busses*
+
+- [`vinyl_buss_destroy(bussName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_destroy)
+
 *Triggers*
 
 - [`vinyl_trigger_create(source, newSourceName, time, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_trigger_create)
