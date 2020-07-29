@@ -1,3 +1,5 @@
+**This function represents planned features for phase 2 of production.**
+
 `vinyl_trigger_create(source, newSourceName, time, scope, function)`
 
 **Returns:** N/A (`undefined`)
