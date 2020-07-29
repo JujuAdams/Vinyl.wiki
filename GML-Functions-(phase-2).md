@@ -1,5 +1,9 @@
 **This functions represent planned features for phase 2 of production.**
 
+*Configuration*
+
+- [`vinyl_asset_split(audioAsset, time1, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_split)
+
 *Playback*
 
 - [`vinyl_pause(soundInstance/group, state)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_pause)
