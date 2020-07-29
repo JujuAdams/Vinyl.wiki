@@ -9,7 +9,7 @@ The gain of a particular GameMaker audio asset can be adjusted across an entire 
 
 &nbsp;
 
-Because sources can be templates and templates play sources, this means it is possible to nest a template inside a template inside a template (and so on) to combine behaviours. This is a powerful tool to achieve complex audio landscapes with minimal amounts of work.
+Because sources can be templates and templates play sources, this means it is possible to nest a template inside a template inside a template (and so on) to combine behaviours. This is a powerful tool to achieve complex audio landscapes with a minimal amount of work.
 
 In this example, we define a [Random](https://github.com/JujuAdams/vinyl/wiki/Random-Template) template and nest it inside a [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Template):
 
