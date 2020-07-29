@@ -13,5 +13,5 @@
 |**Specific**         |                                                                                      |
 |`sources[]`          |Array of sources                                                                      |
 |`loop`               |Whether the template loops                                                            |
-|`pops`               |Whether the queue pops a source from its `sources` array when the source stops playing|
+|`pops`               |Whether the queue pops a source from its `sources` array when the source stops playing<br>*(This behaviour will force `loop` to `false`)*|
 |`loop_single_source` |When set to `true`, the template will loop a source if it's the only source remaining in the `sources` array<br>*(This behaviour will force `loop` to `false` and `pops` to `true`)*|
