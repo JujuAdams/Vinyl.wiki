@@ -29,10 +29,10 @@
 - [`vinyl_is_paused(soundInstance/group)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_paused)
 - [`vinyl_is_stopped(soundInstance/group)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopped)
 
-*Groups*
+*Busses*
 
-- [`vinyl_group_create(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_group_create)
-- [`vinyl_group_destroy(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_group_destroy)
+- [`vinyl_buss_create(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_create)
+- [`vinyl_buss_destroy(groupName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_destroy)
 
 *Triggers*
 
