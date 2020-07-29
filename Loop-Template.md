@@ -1,7 +1,7 @@
 |Name                 |Intent                                                                         |
 |---------------------|-------------------------------------------------------------------------------|
 |**Shared**           |                                                                               |
-|`group`              |Default group for playback. If this variable isn't set, `"master"` will be used|
+|`buss`               |Default bussfor playback. If this variable isn't set, `"master"` will be used  |
 |`gain`               |Base gain                                                                      |
 |`gain_variance_min`  |Lower bound of gain variation (relative to `gain`)                             |
 |`gain_variance_max`  |Upper bound of gain variation (relative to `gain`)                             |
