@@ -2,6 +2,8 @@
 
 -----
 
+[Basic Template](https://github.com/JujuAdams/vinyl/wiki/Basic-Template)
+
 [Loop Template](https://github.com/JujuAdams/vinyl/wiki/Loop-Template)
 
 [Randomize Template](https://github.com/JujuAdams/vinyl/wiki/Randomize-Template)
