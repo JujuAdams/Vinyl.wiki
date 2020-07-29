@@ -14,7 +14,6 @@
 - [`vinyl_template_random(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_random)
 - [`vinyl_template_queue(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_queue)
 - [`vinyl_template_multi(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_multi)
-- [`vinyl_template_blend(name, parameterName, animationCurve, source1, source2, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_blend)
 
 *Playback*
 
