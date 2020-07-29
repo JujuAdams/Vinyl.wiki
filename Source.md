@@ -5,7 +5,9 @@ This is either:
 1. a native [GameMaker audio asset](https://manual.yoyogames.com/#t=The_Asset_Editors%2FSounds.htm)
 2. a Vinyl [template](https://github.com/JujuAdams/vinyl/wiki/Template)
 
-The gain of a particular GameMaker audio asset can be adjusted across an entire project by using [`vinyl_global_asset_gain()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_global_asset_gain).
+The gain of a particular GameMaker audio asset can be adjusted across an entire project by using [`vinyl_global_asset_gain()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_global_asset_gain), otherwise using a native GameMaker audio asset is uncomplicated.
+
+&nbsp;
 
 Because sources can be templates and templates play sources, this means it is possible to nest a template inside a template inside a template (and so on) to multiply behaviours together. This can be a highly powerful tool to achieve complex audio landscapes with minimal amounts of work.
 
