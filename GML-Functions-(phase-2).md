@@ -45,3 +45,10 @@
 - [`vinyl_audio_group_fetch(audioGroup, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_audio_group_fetch)
 - [`vinyl_audio_group_commit()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_audio_group_commit)
 - [`vinyl_audio_group_get_progress()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_audio_group_get_progress)
+
+|Name                 |Intent                                                                         |
+|---------------------|-------------------------------------------------------------------------------|
+|`spatial`            |                                                                               |
+|`spatial_size`       |                                                                               |
+|`spatial_attenuation`|                                                                               |
+|`spatial_factor`     |                                                                               |
