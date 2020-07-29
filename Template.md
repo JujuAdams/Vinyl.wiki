@@ -1,4 +1,4 @@
-A **Template** is the way Vinyl describes playback behaviour. Templates exist globally and are intended to be defined once at the start of the game and reused throughout the life of the application.
+A **Template** is the way Vinyl compartmentalizes playback logic. Templates exist globally and are intended to be defined once at the start of the game and reused throughout the life of the application.
 
 There are four kinds of template:
 
