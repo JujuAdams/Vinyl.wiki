@@ -2,7 +2,6 @@
 
 - [`__vinyl_macros()`](https://github.com/JujuAdams/vinyl/wiki/__vinyl_macros)
 - [`vinyl_asset_gain(audioAsset, gain)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_gain)
-- [`vinyl_asset_split(audioAsset, time1, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_asset_split)
 
 *System*
 
