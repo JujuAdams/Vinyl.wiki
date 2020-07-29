@@ -7,4 +7,4 @@ This is either:
 
 The gain of a particular GameMaker audio asset can be adjusted across an entire project by using [`vinyl_global_asset_gain()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_global_asset_gain).
 
-Because sources can be templates and templates play sources, this means it is possible to nest a template inside a template inside a template (and so on) to compound template behaviours together. This can be a highly powerful tool to achieve complex audio landscapes with minimal amounts of work.
+Because sources can be templates and templates play sources, this means it is possible to nest a template inside a template inside a template (and so on) to multiply behaviours together. This can be a highly powerful tool to achieve complex audio landscapes with minimal amounts of work.
