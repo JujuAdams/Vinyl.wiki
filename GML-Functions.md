@@ -9,8 +9,7 @@
 
 *Templates*
 
-- [`vinyl_template_loop(name, loop)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop)
-- [`vinyl_template_loop_ext(name, head, loop, tail)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop_ext)
+- [`vinyl_template_loop(name, head, loop, tail)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_loop_ext)
 - [`vinyl_template_random(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_random)
 - [`vinyl_template_queue(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_queue)
 - [`vinyl_template_multi(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_multi)
