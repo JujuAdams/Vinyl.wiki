@@ -13,3 +13,4 @@ A **Sound Instance** is a struct that Vinyl creates to keep track of what audio 
 |`pitch`              |Base pitch                                                                     |
 |`pitch_target`       |                                                                               |
 |`pitch_rate`         |                                                                               |
+|`gm_instance`        |                                                                               |
