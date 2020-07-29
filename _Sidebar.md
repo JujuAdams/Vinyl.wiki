@@ -8,6 +8,8 @@
 
 [Source](https://github.com/JujuAdams/vinyl/wiki/Source)
 
+[Template](https://github.com/JujuAdams/vinyl/wiki/Template)
+
 [Sound Instance](https://github.com/JujuAdams/vinyl/wiki/Sound-Instance)
 
 [Buss](https://github.com/JujuAdams/vinyl/wiki/Buss)
