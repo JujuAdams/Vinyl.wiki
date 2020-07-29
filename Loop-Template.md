@@ -14,7 +14,7 @@ The following combinations of sources are valid:
 
 |Name                 |Intent                                                                         |
 |---------------------|-------------------------------------------------------------------------------|
-|**Shared**           |                                                                               |
+|**Common**           |                                                                               |
 |`buss`               |Buss for playback. If this variable isn't set, `"master"` will be used         |
 |`gain`               |Base gain                                                                      |
 |`gain_variance_min`  |Lower bound of gain variation (relative to `gain`)                             |
