@@ -8,4 +8,4 @@
 |[1]     |`[source]`|An additional [source](https://github.com/JujuAdams/vinyl/wiki/Source) that can be chosen for playback|
 |...     |...       |...                                                                                                   |
 
-Defines a [Random](https://github.com/JujuAdams/vinyl/wiki/Random-Pattern) pattern.
+Defines a [Random](https://github.com/JujuAdams/vinyl/wiki/Random-Pattern) pattern. This type of pattern plays a random [source](https://github.com/JujuAdams/Vinyl/wiki/Source) from the defined collection.
