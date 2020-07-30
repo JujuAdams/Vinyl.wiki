@@ -1,4 +1,4 @@
-A **Queue** pattern plays sources in a particular order and are useful for controlling the flow of audio playback. Sources for playback by a queue are stored in the `sources[]` property, and the index of the current source being played is given by `playing_index`.
+A **Queue** pattern plays sources in a particular order as defined by the `sources[]` property. The index of the current source being played is given by `playing_index`. `playing_index` and `sources[]` can be manipulated for queue [sound instances](https://github.com/JujuAdams/vinyl/wiki/Sound-Instance) as well, though be careful you don't try to play sources that don't exist!
 
 Queues can be set to `loop`, `pop`, or `loop_on_last` - see below for explanation. 
 
