@@ -8,6 +8,8 @@ The following combinations of sources are valid:
 3. `loop + outro`
 4. `intro + loop + outro`
 
+Please note that the `intro` and `outro` sources will never loop.
+
 &nbsp;
 
 *Properties:*
