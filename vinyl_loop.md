@@ -2,10 +2,8 @@
 
 **Returns:** [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) pattern struct
 
-|Argument|Name   |Purpose|
-|--------|-------|-------|
-|1       |`intro`|       |
-|2       |`loop` |       |
-|3       |`outro`|       |
-
-Defines a [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) pattern.
+|Argument|Name   |Purpose                                                                                                                |
+|--------|-------|-----------------------------------------------------------------------------------------------------------------------|
+|1       |`intro`|[Source](https://github.com/JujuAdams/vinyl/wiki/Source) to play first. Use `undefined` or an empty string for no intro|
+|2       |`loop` |[Source](https://github.com/JujuAdams/vinyl/wiki/Source) to loop until the sound instance is stopped                   |
+|3       |`outro`|[Source](https://github.com/JujuAdams/vinyl/wiki/Source) to play last. Use `undefined` or an empty string for no outro |
