@@ -8,6 +8,8 @@
 |1       |`loop` |[Source](https://github.com/JujuAdams/vinyl/wiki/Source) to loop until the [sound instance](https://github.com/JujuAdams/vinyl/wiki/Sound-Instance) is stopped                   |
 |2       |`outro`|[Source](https://github.com/JujuAdams/vinyl/wiki/Source) to play last. Use `undefined` or an empty string for no outro |
 
+A [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) pattern loops the given `loop` [source](https://github.com/JujuAdams/vinyl/wiki/Source), and will bookend the loop with an `intro` or `outro`.
+
 &nbsp;
 
 Alternatively, only one argument can be provided to this function to loop a single [source](https://github.com/JujuAdams/vinyl/wiki/Source) without an intro or outro. This is the same as executing `vinyl_loop(undefined, source, undefined)`.
