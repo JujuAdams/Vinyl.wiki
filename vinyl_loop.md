@@ -10,7 +10,7 @@
 
 &nbsp;
 
-Alternatively, only one argument can be provided to this function to loop a single [source](https://github.com/JujuAdams/vinyl/wiki/Source) without an intro or outro source.
+Alternatively, only one argument can be provided to this function to loop a single [source](https://github.com/JujuAdams/vinyl/wiki/Source) without an intro or outro.
 
 
 |Argument|Name    |Purpose                                                                                                                |
