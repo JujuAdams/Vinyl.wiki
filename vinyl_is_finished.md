@@ -8,4 +8,4 @@
 
 A sound is considered "finished" once all playback has ended. Between [`vinyl_stop()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop) being called and a sound completely finishing playback, the sound is considered ["stopping"](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping). If a sound has no fade out or `outro` then it'll finish immediately.
 
-*NB. A sound cannot be "stopping" and "finished" at the same time - it is one or the other.*
+*N.B. A sound cannot be "stopping" and "finished" at the same time - it is one or the other.*
