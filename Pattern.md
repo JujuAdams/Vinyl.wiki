@@ -7,6 +7,8 @@
 
 As described on the [Source](https://github.com/JujuAdams/vinyl/wiki/Source) page, patterns can be used as sources and, as such, patterns can be nested inside other patterns. Please read the [Source](https://github.com/JujuAdams/vinyl/wiki/Source) page for more information and examples on using patterns in creative ways.
 
+&nbsp;
+
 All patterns contain the following basic properties, in addition to properties specific to each pattern type:
 
 |Name                 |Intent                                                                         |
@@ -20,6 +22,8 @@ All patterns contain the following basic properties, in addition to properties s
 |`pitch_variance_max` |Upper bound of pitch variation (relative to `pitch`)                           |
 |`time_fade_in`       |Time taken to fade the pattern in (in milliseconds)<br>Use `undefined` or a negative number for no fade in |
 |`time_fade_out`      |Time taken to fade the pattern in (in milliseconds)<br>Use `undefined` or a negative number for no fade out|
+
+&nbsp;
 
 The global struct `vinyl_lib` exists for you to more conveniently store your patterns for access across a project. Only patterns that have been stored in `vinyl_lib` will be serialised when using [`vinyl_system_export()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_export).
 
