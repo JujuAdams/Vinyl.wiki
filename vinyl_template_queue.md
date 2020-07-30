@@ -1,6 +1,6 @@
-`vinyl_template_queue(name, source, ...)`
+`vinyl_queue(name, source, ...)`
 
-**Returns:** [Queue](https://github.com/JujuAdams/vinyl/wiki/Queue-Template) struct
+**Returns:** [Queue](https://github.com/JujuAdams/vinyl/wiki/Queue-Pattern) struct
 
 |Argument|Name      |Purpose|
 |--------|----------|-------|
@@ -9,4 +9,4 @@
 |[2]     |`[source]`|       |
 |...     |...       |...    |
 
-Defines a [Queue](https://github.com/JujuAdams/vinyl/wiki/Queue-Template) template.
+Defines a [Queue](https://github.com/JujuAdams/vinyl/wiki/Queue-Pattern) template.
