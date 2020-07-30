@@ -6,7 +6,7 @@ A **Sound Instance** is a struct that Vinyl creates to keep track of what audio 
 
 |Name                 |Intent                                                                         |
 |---------------------|-------------------------------------------------------------------------------|
-|`buss`               |Name of the buss being used for playback                                       |
+|`buss`               |Name of the [buss](https://github.com/JujuAdams/vinyl/wiki/Buss) being used to play this sound instance                        |
 |`gain`               |Base gain                                                                      |
 |`gain_target`        |                                                                               |
 |`gain_rate`          |                                                                               |
