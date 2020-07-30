@@ -1,6 +1,6 @@
 `vinyl_is_stopping(soundInstance/buss)`
 
-**Returns:** Whether the sound is stopping (boolean)
+**Returns:** Whether the sound is stopping playback, either due to a fade out or a [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) `outro` (boolean)
 
 |Argument|Name                |Purpose                                                                                                                            |
 |--------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------|
