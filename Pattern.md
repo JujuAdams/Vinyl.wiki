@@ -7,7 +7,7 @@
 
 As described on the [Source](https://github.com/JujuAdams/vinyl/wiki/Source) page, patterns can be used as sources and, as such, patterns can be nested inside other patterns.
 
-All templates contain the following properties:
+All patterns contain the following properties:
 
 |Name                 |Intent                                                                         |
 |---------------------|-------------------------------------------------------------------------------|
