@@ -22,8 +22,8 @@ The following combinations of sources are valid:
 |`pitch`              |Base pitch                                                                     |
 |`pitch_variance_min` |Lower bound of pitch variation (relative to `pitch`)                           |
 |`pitch_variance_max` |Upper bound of pitch variation (relative to `pitch`)                           |
-|`time_fade_in`       |                                                                               |
-|`time_fade_out`      |                                                                               |
+|`time_fade_in`       |Time taken to fade the sound instance in (in milliseconds). Use `undefined` or a negative number for instant    |
+|`time_fade_out`      |Time taken to fade the sound instance in (in milliseconds). Use `undefined` or a negative number for no fade out|
 |**Specific**         |                                                                               |
 |`intro`              |Intro [source](https://github.com/JujuAdams/Vinyl/wiki/Source)                 |
 |`loop`               |Loop [source](https://github.com/JujuAdams/Vinyl/wiki/Source)                  |
