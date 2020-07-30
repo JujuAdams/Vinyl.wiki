@@ -1,3 +1,9 @@
+A **Multi** pattern will play all nested [sources](https://github.com/JujuAdams/vinyl/wiki/Source) simultaneously. This is useful for music arrangements where you might want to cross-fade individual instrument stems or for ambiences where proximity to certain features changes the emphasis of certain layers.
+
+If `loop` is set to `true`, each **individual** [source](https://github.com/JujuAdams/vinyl/wiki/Source) will loop at their own rate. This means that each [source](https://github.com/JujuAdams/vinyl/wiki/Source) loops seamlessly but they may go out of sync (even if they have the same apparent length).
+
+If you want to synchronize playback of all [sources](https://github.com/JujuAdams/vinyl/wiki/Source) with a multi pattern, set `synchronize` to `true`. The ensures that the multi's behaviour will be controlled by the **shortest** [source](https://github.com/JujuAdams/vinyl/wiki/Source). If two or more [sources](https://github.com/JujuAdams/vinyl/wiki/Source) have the exact same length, then the [source](https://github.com/JujuAdams/vinyl/wiki/Source) with the lower index in `sources[]` will be chosen as the "master" [source](https://github.com/JujuAdams/vinyl/wiki/Source).
+
 *Properties:*
 
 |Name                 |Intent                                                                         |
