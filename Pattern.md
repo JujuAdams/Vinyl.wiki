@@ -24,7 +24,7 @@ All templates contain the following properties:
 The global struct `vinyl_lib` exists for you to more conveniently store your patterns for access across a project. Only patterns that have been stored in `vinyl_lib` will be serialised when using [`vinyl_system_export()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_export).
 
 ```GML
-////Game Start
+//// Game Start
 //Create a new pattern for a footstep, choosing randomly between three GameMaker audio assets
 vinyl_lib.footstep = vinyl_random(snd_step_0, snd_step_1, snd_step_2);
 
@@ -32,7 +32,7 @@ vinyl_lib.footstep = vinyl_random(snd_step_0, snd_step_1, snd_step_2);
 vinyl_lib.footstep.pitch_variance_min = -0.1;
 vinyl_lib.footstep.pitch_variance_max =  0.1;
 
-////Step Event of a character
+//// Step Event of a character
 //If the player is holding the left or right arrow key...
 if (keyboard_check(vk_left) or keyboard_check(vk_right))
 {
