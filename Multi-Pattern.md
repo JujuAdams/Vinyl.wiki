@@ -14,5 +14,4 @@
 |`time_fade_out`      |Time taken to fade the pattern in (in milliseconds)<br>Use `undefined` or a negative number for no fade out|
 |**Specific**         |                                                                               |
 |`sources[]`          |Array of sources                                                               |
-|`source_gain[]`      |                                                                               |
-|`synchronize`        |                                                                               |
+|`synchronize`        |Whether sources should have their playback synchronized                        |
