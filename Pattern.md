@@ -1,4 +1,4 @@
-**Patterns** are the way Vinyl compartmentalizes playback logic. Patterns are designed to be defined once at the start of the game and then reused throughout the game. There are four kinds of pattern:
+**Patterns** represent different kinds of logic that Vinyl can use to play sounds. Patterns are designed to be defined once at the start of the game and then reused throughout the game. There are four kinds of pattern:
 
 1. [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern)
 2. [Random](https://github.com/JujuAdams/vinyl/wiki/Random-Pattern)
