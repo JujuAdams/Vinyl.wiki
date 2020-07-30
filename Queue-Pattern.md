@@ -3,7 +3,8 @@ If a queue pattern has `pop` or `loop_last_source` set to `true`, it will not lo
 ```GML
 var _queue = vinyl_queue(snd_a, snd_b, snd_c);
 _queue.pop = true;
-vinyl_loop(_queue);
+var _loop = vinyl_loop(_queue);
+vinyl_play(_loop);
 ```
 
 Once `snd_c` has [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished), the `sources[]` array (see below) is empty and the queue sound instance is now considered [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished) as a whole. Normally, one would expect the loop behaviour of [`vinyl_loop()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_loop) to restart the queue in this situation, but given that the queue's `sources[]` array is empty, there is nothing to play. Thus, the loop is also [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished).
