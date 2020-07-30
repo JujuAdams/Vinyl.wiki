@@ -1,6 +1,6 @@
-A **Random** template has no fixed number of input sources, but it must have at least one source. Sources available to sound instances created using a Random template are stored in the `sources[]` array.
+A **Random** pattern has a flexible number of input sources, but it must have at least one source. Sources available to sound instances created using a Random pattern are stored in the `sources[]` array.
 
-The `loop` property determines whether Random sound instances will play their randomized audio indefinitely once playback has started. Gain and pitch will be re-randomized for every new source played by a Random sound instance.
+The `loop` property determines whether a Random pattern will play their randomized audio indefinitely once playback has started. Gain and pitch will be re-randomized for every new source played.
 
 &nbsp;
 
