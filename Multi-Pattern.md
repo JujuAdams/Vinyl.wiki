@@ -15,3 +15,4 @@
 |**Specific**         |                                                                               |
 |`sources[]`          |Array of [sources](https://github.com/JujuAdams/Vinyl/wiki/Source)                                                               |
 |`synchronize`        |Whether [sources](https://github.com/JujuAdams/Vinyl/wiki/Source) should have their playback synchronized                        |
+|`loop`               |Whether the pattern loops                                                      |
