@@ -4,7 +4,7 @@ Busses can be nested inside each other. If the parent buss has its gain increase
 
 A [pattern](https://github.com/JujuAdams/vinyl/wiki/Pattern) can have its `buss` property set so that any sound instances that are created using that pattern are automatically played in the given buss.
 
-Busses are created using [`vinyl_buss_create()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_create) and can be retrieved with [`vinyl_buss_get()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_get). Busses are intended to be set up once at the start of the game and not deleted thereafter. The `"master"` buss is special and always exists and can be accessed using `vinyl_master_buss` or `vinyl_buss_get("master")`.
+Busses are created using [`vinyl_buss_create()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_create) and can be retrieved with [`vinyl_buss_get()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_get). Busses are intended to be set up once at the start of the game and not deleted thereafter. The `"master"` buss is special and always exists and can be accessed using the global struct `vinyl_master_buss` or `vinyl_buss_get("master")`.
 
 &nbsp;
 
