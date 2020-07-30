@@ -1,4 +1,4 @@
-A **Random** pattern has a flexible number of input sources, but it must have at least one source. Sources available to sound instances created using a Random pattern are stored in the `sources[]` array.
+A **Random** pattern has a flexible number of input [sources](https://github.com/JujuAdams/Vinyl/wiki/Source), but it must have at least one [source](https://github.com/JujuAdams/Vinyl/wiki/Source). Every time a random pattern is played, a random [source](https://github.com/JujuAdams/Vinyl/wiki/Source) is chosen from `sources[]` and is played.
 
 The `loop` property determines whether a Random pattern will play their randomized audio indefinitely once playback has started. Gain and pitch will be re-randomized for every new source played.
 
@@ -19,5 +19,5 @@ The `loop` property determines whether a Random pattern will play their randomiz
 |`time_fade_in`       |Time taken to fade the pattern in (in milliseconds)<br>Use `undefined` or a negative number for no fade in |
 |`time_fade_out`      |Time taken to fade the pattern in (in milliseconds)<br>Use `undefined` or a negative number for no fade out|
 |**Specific**         |                                                                               |
-|`sources[]`          |Array of  [sources](https://github.com/JujuAdams/Vinyl/wiki/Source)            |
+|`sources[]`          |Array of [sources](https://github.com/JujuAdams/Vinyl/wiki/Source)            |
 |`loop`               |Whether the pattern loops                                                      |
