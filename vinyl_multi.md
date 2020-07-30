@@ -1,12 +1,11 @@
-`vinyl_multi(name, source, ...)`
+`vinyl_multi(source, ...)`
 
 **Returns:** [Multi](https://github.com/JujuAdams/vinyl/wiki/Multi-Pattern) struct
 
-|Argument|Name      |Purpose|
-|--------|----------|-------|
-|0       |`name`    |       |
-|1       |`source`  |       |
-|[2]     |`[source]`|       |
-|...     |...       |...    |
+|Argument|Name      |Purpose                                                                |
+|--------|----------|-----------------------------------------------------------------------|
+|0       |`source`  |A [source](https://github.com/JujuAdams/vinyl/wiki/Source) to be played|
+|[1]     |`[source]`|A [source](https://github.com/JujuAdams/vinyl/wiki/Source) to be played|
+|...     |...       |...                                                                    |
 
 Defines a [Multi](https://github.com/JujuAdams/vinyl/wiki/Multi-Pattern) template.
