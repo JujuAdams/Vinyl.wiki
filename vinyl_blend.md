@@ -1,8 +1,8 @@
 **This function represents planned features for phase 2 of production.**
 
-`vinyl_template_blend(name, parameterName, animationCurve, source1, source2, ...)`
+`vinyl_blend(name, parameterName, animationCurve, source1, source2, ...)`
 
-**Returns:** [Blend](https://github.com/JujuAdams/vinyl/wiki/Blend-Template) struct
+**Returns:** [Blend](https://github.com/JujuAdams/vinyl/wiki/Blend-Pattern) struct
 
 |Argument|Name            |Purpose|
 |--------|----------------|-------|
@@ -14,4 +14,4 @@
 |[5]     |`[source3]`     |       |
 |...     |...             |...    |
 
-Defines a [Blend](https://github.com/JujuAdams/vinyl/wiki/Blend-Template) template.
+Defines a [Blend](https://github.com/JujuAdams/vinyl/wiki/Blend-Pattern) pattern.
