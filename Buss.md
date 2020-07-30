@@ -12,12 +12,12 @@ All busses contain the following properties:
 
 |Name            |Intent                                                                       |
 |----------------|-----------------------------------------------------------------------------|
-|`gain`          |Base gain, applied to all child sound instances and busses                   |
-|`gain_target`   |                                                                             |
-|`gain_rate`     |                                                                             |
-|`pitch`         |Base pitch, applied to all child sound instances and busses                  |
-|`pitch_target`  |                                                                             |
-|`pitch_rate`    |                                                                             |
+|`gain`               |Gain for playback                                                              |
+|`gain_target`        |Target gain to interpolate towards                                             |
+|`gain_rate`          |Rate of change for the above interpolation (gain units per second)             |
+|`pitch`              |Pitch for playback                                                             |
+|`pitch_target`       |Target pitch to interpolate towards                                            |
+|`pitch_rate`         |Rate of change for the above interpolation (pitch units per second)            |
 |`<childBuss1>{}`|**Read only**. A buss struct for a child buss. The name of the variable is the same as the name specified when calling [`vinyl_buss_create()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_create)|
 |`<childBuss2>{}`|**Read only**. A buss struct for another child buss                                         |
 |...             |...                                                                          |
