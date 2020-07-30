@@ -19,5 +19,5 @@ The `loop` property determines whether a Random pattern will play their randomiz
 |`time_fade_in`       |Time taken to fade the pattern in (in milliseconds)<br>Use `undefined` or a negative number for no fade in |
 |`time_fade_out`      |Time taken to fade the pattern in (in milliseconds)<br>Use `undefined` or a negative number for no fade out|
 |**Specific**         |                                                                               |
-|`sources[]`          |Array of [sources](https://github.com/JujuAdams/Vinyl/wiki/Source)            |
+|`sources[]`          |Array of [sources](https://github.com/JujuAdams/Vinyl/wiki/Source) to choose from           |
 |`loop`               |Whether the pattern loops                                                      |
