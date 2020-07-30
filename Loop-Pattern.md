@@ -6,9 +6,9 @@ When a Loop pattern is played using [`vinyl_play()`](https://github.com/JujuAdam
 
 The following combinations of sources are valid:
 1. `loop`
-2. `intro + loop`
-3. `loop + outro`
-4. `intro + loop + outro`
+2. `intro -> loop`
+3. `loop -> outro`
+4. `intro -> loop -> outro`
 
 &nbsp;
 
