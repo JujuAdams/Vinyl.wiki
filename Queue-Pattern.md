@@ -1,4 +1,4 @@
-If a queue pattern has `pop` or `loop_last_source` set to `true`, it will not loop when nested inside a [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) pattern. For example:
+If a queue pattern has `pop` or `loop_on_last` set to `true`, it will not loop when nested inside a [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) pattern. For example:
 
 ```GML
 var _queue = vinyl_queue(snd_a, snd_b, snd_c);
@@ -30,4 +30,4 @@ Once `snd_c` has [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_fin
 |`playing_index`      |The index of `sources[]` that is currently playing                             |
 |`loop`               |Whether the queue starts playing the first source in its `sources` array when the final source has [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished) or is [stopping](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping)|
 |`pops`               |Whether the queue removes a [source](https://github.com/JujuAdams/Vinyl/wiki/Source) from its `sources` array when the [source](https://github.com/JujuAdams/Vinyl/wiki/Source) has [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished) or is [stopping](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping)<br>*(This behaviour will force `loop` to `false`)*|
-|`loop_last_source`  |When set to `true`, the queue will loop a [source](https://github.com/JujuAdams/Vinyl/wiki/Source) if it is the only [source](https://github.com/JujuAdams/Vinyl/wiki/Source) in the `sources` array<br>*(This behaviour will force both `loop` and `pops` to `true`)*|
+|`loop_on_last`       |When set to `true`, the queue will loop a [source](https://github.com/JujuAdams/Vinyl/wiki/Source) if it is the only [source](https://github.com/JujuAdams/Vinyl/wiki/Source) in the `sources` array<br>*(This behaviour will force both `loop` and `pops` to `true`)*|
