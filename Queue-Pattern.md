@@ -13,7 +13,7 @@
 |`time_fade_in`       |Time taken to fade the pattern in (in milliseconds)<br>Use `undefined` or a negative number for no fade in |
 |`time_fade_out`      |Time taken to fade the pattern in (in milliseconds)<br>Use `undefined` or a negative number for no fade out|
 |**Specific**         |                                                                                      |
-|`sources[]`          |Array of sources                                                                      |
+|`sources[]`          |Array of [sources](https://github.com/JujuAdams/Vinyl/wiki/Source)                    |
 |`loop`               |Whether the queue starts playing the first source in its `sources` array when the final source has finished playing|
 |`pops`               |Whether the queue pops a source from its `sources` array when the source stops playing<br>*(This behaviour will force *`loop`* to *`false`*)*|
 |`loop_single_source` |When set to `true`, the queue will loop a source if it is the only source in the `sources` array<br>*(This behaviour will force *`loop`* to *`false`* and *`pops`* to *`true`*)*|
