@@ -7,7 +7,7 @@
 
 As described on the [Source](https://github.com/JujuAdams/vinyl/wiki/Source) page, patterns can be used as sources and, as such, patterns can be nested inside other patterns.
 
-The global struct `vinyl_lib` exists for you to more conveniently store your patterns for access across a project. Only patterns that have been stored in `vinyl_lib` will be serialised when using `vinyl_system_export()`.
+The global struct `vinyl_lib` exists for you to more conveniently store your patterns for access across a project. Only patterns that have been stored in `vinyl_lib` will be serialised when using [`vinyl_system_export()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_export).
 
 ```GML
 ///Game Start
