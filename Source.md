@@ -1,6 +1,4 @@
-A **Source** is something that Vinyl can play as a sound.
-
-This is either:
+A **Source** is something that Vinyl can play as a sound. This is either:
 
 1. a native [GameMaker audio asset](https://manual.yoyogames.com/#t=The_Asset_Editors%2FSounds.htm)
 2. a Vinyl [pattern](https://github.com/JujuAdams/vinyl/wiki/Pattern)
