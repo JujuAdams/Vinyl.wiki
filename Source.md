@@ -16,7 +16,11 @@ vinyl_lib.random_section = vinyl_random(snd_song_loop_0, snd_song_loop_1);
 vinyl_lib.song = vinyl_loop(snd_song_intro, vinyl_lib.random_section, snd_song_outro);
 ```
 
-If we then call [`vinyl_play(vinyl_lib.song)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play), Vinyl will create a new [sound instance](https://github.com/JujuAdams/vinyl/wiki/Sound-Instance) and play the `vinyl_lib.song` pattern. `snd_song_intro` will play and, once finished, `vinyl_lib.random_section` will be played, which in turn will play either `snd_song_loop_0` or `snd_song_loop_1`. `vinyl_lib.random_section` will continue to loop forever, choosing to play either one of its two sources at the start of every loop, until [`vinyl_stop()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop) is called targeting the sound instance. The sound instance is now considered ["stopping"](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping) and `snd_song_outro` will then play once at the end of the next loop of `vinyl_lib.random_section`. When `snd_song_outro` finishes playing then the sound instance is considered ["finished"](https://github.com/JujuAdams/Vinyl/wiki/vinyl_is_finished).
+If we then call [`vinyl_play(vinyl_lib.song)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play), Vinyl will create a new [sound instance](https://github.com/JujuAdams/vinyl/wiki/Sound-Instance) and play the `vinyl_lib.song` pattern. `snd_song_intro` will play and, once finished, `vinyl_lib.random_section` will be played, which in turn will play either `snd_song_loop_0` or `snd_song_loop_1`.
+
+`vinyl_lib.random_section` will continue to loop forever, choosing to play either one of its two sources at the start of every loop.
+
+When [`vinyl_stop()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop) is called targeting the sound instance, the sound instance is now considered ["stopping"](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping) and `snd_song_outro` will then play once at the end of the next loop of `vinyl_lib.random_section`. When `snd_song_outro` finishes playing then the sound instance is considered ["finished"](https://github.com/JujuAdams/Vinyl/wiki/vinyl_is_finished).
 
 It isn't necessary to store all patterns in `vinyl_lib`, especially if they're only used once, so the following code will achieve the same effect:
 
