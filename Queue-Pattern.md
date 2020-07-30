@@ -1,4 +1,6 @@
-If a queue pattern has `pop` or `loop_on_last` set to `true`, it will not replay the entire queue when nested inside a [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) pattern. For example:
+A **Queue** pattern plays sources in a particular order and are useful for controlling the flow of audio playback. Sources for playback by a queue are stored in the `sources[]` property, and the index of the current source being played is given by `playing_index`.
+
+Queues can be set to `loop`, `pop`, or `loop_on_last`. See below in the table of properties for an explanation. Bear in mind that if a queue pattern has `pop` or `loop_on_last` set to `true`, it will not replay the entire queue when nested inside a [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) pattern. For example:
 
 ```GML
 var _queue = vinyl_queue(snd_a, snd_b, snd_c);
