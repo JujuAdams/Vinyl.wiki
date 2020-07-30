@@ -30,3 +30,4 @@ The following combinations of [sources](https://github.com/JujuAdams/vinyl/wiki/
 |`intro`              |Intro [source](https://github.com/JujuAdams/Vinyl/wiki/Source)                 |
 |`loop`               |Loop [source](https://github.com/JujuAdams/Vinyl/wiki/Source)                  |
 |`outro`              |Outro [source](https://github.com/JujuAdams/Vinyl/wiki/Source)                 |
+|`wait_to_play_outro` |When set to `false`, the pattern will not wait for the `loop` source to stop before playing the `outro` source|
