@@ -16,3 +16,12 @@ with(vinyl_buss_create("sound effect")) //This buss is a child of "master"
     vinyl_buss_create("narration");
 }
 ```
+
+The following buss names are forbidden:
+ - `master`
+ - `gain`
+ - `gain_target`
+ - `gain_rate`
+ - `pitch`
+ - `pitch_target`
+ - `pitch_rate`
