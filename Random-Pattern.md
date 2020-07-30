@@ -4,7 +4,7 @@ The `loop` property determines whether a Random pattern will play their randomiz
 
 &nbsp;
 
-*Random Properties:*
+*Properties:*
 
 |Name                 |Intent                                                                         |
 |---------------------|-------------------------------------------------------------------------------|
