@@ -8,7 +8,7 @@ Busses are created using [`vinyl_buss_create()`](https://github.com/JujuAdams/vi
 
 &nbsp;
 
-*Buss Properties:*
+All busses contain the following properties:
 
 |Name            |Intent                                                                       |
 |----------------|-----------------------------------------------------------------------------|
