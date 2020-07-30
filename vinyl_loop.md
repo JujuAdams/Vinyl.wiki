@@ -12,7 +12,7 @@ Defines a [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) pattern. 
 
 &nbsp;
 
-Alternatively, only one argument can be provided to this function to loop a single [source](https://github.com/JujuAdams/vinyl/wiki/Source) without an intro or outro. This is the same as executing `vinyl_loop(undefined, source, undefined)`.
+Alternatively, only one argument can be provided to this function to loop a single [source](https://github.com/JujuAdams/vinyl/wiki/Source) without an intro or outro. This is conceptually the same as executing `vinyl_loop(undefined, source, undefined)`.
 
 
 |Argument|Name    |Purpose                                                                                                                |
