@@ -6,4 +6,4 @@
 |--------|----|-------|
 |None    |    |       |
 
-Must be called once every frame.
+Must be called once every frame in the [End Step](https://manual.yoyogames.com/#t=The_Asset_Editors%2FObject_Properties%2FObject_Events.htm) event.
