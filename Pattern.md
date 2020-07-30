@@ -5,7 +5,7 @@
 3. [Queue](https://github.com/JujuAdams/vinyl/wiki/Queue-Pattern)
 4. [Multi](https://github.com/JujuAdams/vinyl/wiki/Multi-Pattern)
 
-As described on the [Source](https://github.com/JujuAdams/vinyl/wiki/Source) page, patterns can be used as sources and, as such, patterns can be nested inside other patterns.
+As described on the [Source](https://github.com/JujuAdams/vinyl/wiki/Source) page, patterns can be used as sources and, as such, patterns can be nested inside other patterns. Please read the [Source](https://github.com/JujuAdams/vinyl/wiki/Source) page for more information and examples on using patterns in creative ways.
 
 All patterns contain the following basic properties, in addition to properties specific to each pattern type:
 
