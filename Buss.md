@@ -18,7 +18,7 @@ Busses are created using [`vinyl_buss_create()`](https://github.com/JujuAdams/vi
 |`pitch`         |Base pitch, applied to all child sound instances and busses                  |
 |`pitch_target`  |                                                                             |
 |`pitch_rate`    |                                                                             |
-|`<childBuss1>{}`|A buss struct for a child buss. The name of the variable is the same as the same specified when calling [`vinyl_buss_create()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_create)|
+|`<childBuss1>{}`|A buss struct for a child buss. The name of the variable is the same as the name specified when calling [`vinyl_buss_create()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_create)|
 |`<childBuss2>{}`|A buss struct for another child buss                                         |
 |...             |...                                                                          |
 
