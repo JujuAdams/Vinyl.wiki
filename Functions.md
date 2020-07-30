@@ -9,7 +9,7 @@
 
 *Patterns*
 
-- [`vinyl_loop(intro, loop, outro)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_loop) or [`vinyl_loop(loop)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_loop)
+- [`vinyl_loop(intro, loop, outro)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_loop) or [`vinyl_loop(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_loop)
 - [`vinyl_random(source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_random)
 - [`vinyl_queue(source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_queue)
 - [`vinyl_multi(source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_multi)
