@@ -9,10 +9,10 @@
 
 *Patterns*
 
-- [`vinyl_loop(name, head, loop, tail)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_loop)
-- [`vinyl_random(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_random)
-- [`vinyl_queue(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_queue)
-- [`vinyl_multi(name, source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_multi)
+- [`vinyl_loop(intro, loop, outro)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_loop)
+- [`vinyl_random(source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_random)
+- [`vinyl_queue(source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_queue)
+- [`vinyl_multi(source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_multi)
 
 *Playback*
 
