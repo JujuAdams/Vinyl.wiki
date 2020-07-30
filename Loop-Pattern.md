@@ -10,7 +10,7 @@ The following combinations of sources are valid:
 
 &nbsp;
 
-*Loop Properties:*
+*Properties:*
 
 |Name                 |Intent                                                                         |
 |---------------------|-------------------------------------------------------------------------------|
