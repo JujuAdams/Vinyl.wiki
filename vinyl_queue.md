@@ -8,4 +8,4 @@
 |[1]     |`[source]`|Second [source](https://github.com/JujuAdams/vinyl/wiki/Source) to play|
 |...     |...       |...                                                                    |
 
-Defines a [Queue](https://github.com/JujuAdams/vinyl/wiki/Queue-Pattern) template.
+Defines a [Queue](https://github.com/JujuAdams/vinyl/wiki/Queue-Pattern) pattern. This type of pattern plays [sources](https://github.com/JujuAdams/vinyl/wiki/Source) in the defined order.
