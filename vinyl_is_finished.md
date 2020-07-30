@@ -6,4 +6,6 @@
 |--------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------|
 |0       |`soundInstance/buss`|Sound to target. If a [buss](https://github.com/JujuAdams/vinyl/wiki/Buss) is specified, this function will return `true` only if *all* child sounds/busses have finished|
 
-A sound is considered "finished" once all playback has ended. Between [`vinyl_stop()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop) being called and a sound completely finishing playback, the sound is considered ["stopping"](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping). A sound cannot be "stopping" and "finished" at the same time - it is one or the other.
+A sound is considered "finished" once all playback has ended. Between [`vinyl_stop()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop) being called and a sound completely finishing playback, the sound is considered ["stopping"](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping).
+
+*NB. A sound cannot be "stopping" and "finished" at the same time - it is one or the other.*
