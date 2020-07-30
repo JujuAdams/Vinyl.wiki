@@ -1,6 +1,6 @@
 A **Queue** pattern plays sources in a particular order and are useful for controlling the flow of audio playback. Sources for playback by a queue are stored in the `sources[]` property, and the index of the current source being played is given by `playing_index`.
 
-Queues can be set to `loop`, `pop`, or `loop_on_last`. See below in the table of properties for an explanation. 
+Queues can be set to `loop`, `pop`, or `loop_on_last` - see below for explanation. 
 
 &nbsp;
 
