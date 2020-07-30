@@ -1,4 +1,4 @@
-If a queue pattern has `pop` or `loop_last_source` set to `true`, it will not loop when placed inside a [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) pattern. For example:
+If a queue pattern has `pop` or `loop_last_source` set to `true`, it will not loop when nested inside a [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) pattern. For example:
 
 ```GML
 var _queue = vinyl_queue(snd_0, snd_1, snd_2);
