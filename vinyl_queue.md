@@ -1,4 +1,4 @@
-`vinyl_queue(name, source, ...)`
+`vinyl_queue(source, ...)`
 
 **Returns:** [Queue](https://github.com/JujuAdams/vinyl/wiki/Queue-Pattern) struct
 
