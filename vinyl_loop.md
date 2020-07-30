@@ -5,5 +5,5 @@
 |Argument|Name   |Purpose                                                                                                                |
 |--------|-------|-----------------------------------------------------------------------------------------------------------------------|
 |1       |`intro`|[Source](https://github.com/JujuAdams/vinyl/wiki/Source) to play first. Use `undefined` or an empty string for no intro|
-|2       |`loop` |[Source](https://github.com/JujuAdams/vinyl/wiki/Source) to loop until the sound instance is stopped                   |
+|2       |`loop` |[Source](https://github.com/JujuAdams/vinyl/wiki/Source) to loop until the [sound instance](https://github.com/JujuAdams/vinyl/wiki/Sound-Instance) is stopped                   |
 |3       |`outro`|[Source](https://github.com/JujuAdams/vinyl/wiki/Source) to play last. Use `undefined` or an empty string for no outro |
