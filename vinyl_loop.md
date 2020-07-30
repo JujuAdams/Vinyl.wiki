@@ -13,6 +13,6 @@
 Alternatively, only one argument can be provided to this function to loop a single [source](https://github.com/JujuAdams/vinyl/wiki/Source) without an intro or outro source.
 
 
-|Argument|Name   |Purpose                                                                                                                |
-|--------|-------|-----------------------------------------------------------------------------------------------------------------------|
-|0       |`loop` |[Source](https://github.com/JujuAdams/vinyl/wiki/Source) to loop until the [sound instance](https://github.com/JujuAdams/vinyl/wiki/Sound-Instance) is stopped                   |
+|Argument|Name    |Purpose                                                                                                                |
+|--------|--------|-----------------------------------------------------------------------------------------------------------------------|
+|0       |`source`|[Source](https://github.com/JujuAdams/vinyl/wiki/Source) to loop until the [sound instance](https://github.com/JujuAdams/vinyl/wiki/Sound-Instance) is stopped                   |
