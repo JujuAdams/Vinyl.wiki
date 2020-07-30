@@ -6,7 +6,7 @@ _queue.pop = true;
 vinyl_loop(_queue);
 ```
 
-Once `snd_2` has finished, the `sources[]` array (see below) is empty and the queue sound instance is now considered finished as a whole. Normally, one would expect the loop behaviour of [`vinyl_loop()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_loop) to restart the queue in this situation, but given that the queue's `sources[]` array is empty, there is nothing to play. Thus, the loop is also finished.
+Once `snd_2` has [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished), the `sources[]` array (see below) is empty and the queue sound instance is now considered [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished) as a whole. Normally, one would expect the loop behaviour of [`vinyl_loop()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_loop) to restart the queue in this situation, but given that the queue's `sources[]` array is empty, there is nothing to play. Thus, the loop is also [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished).
 
 &nbsp;
 
