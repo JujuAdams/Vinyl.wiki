@@ -4,6 +4,8 @@ If `loop` is set to `true`, each **individual** [source](https://github.com/Juju
 
 If you want to synchronize playback of all [sources](https://github.com/JujuAdams/vinyl/wiki/Source) with a multi pattern, set `synchronize` to `true`. The ensures that the multi's behaviour will be controlled by the **shortest** [source](https://github.com/JujuAdams/vinyl/wiki/Source). If two or more [sources](https://github.com/JujuAdams/vinyl/wiki/Source) have the exact same length, then the [source](https://github.com/JujuAdams/vinyl/wiki/Source) with the lower index in `sources[]` will be chosen as the "master" [source](https://github.com/JujuAdams/vinyl/wiki/Source).
 
+`synchronize` can also be used without `loop`. If `synchronize` is set to `true`, the multi pattern will [stop](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping) all child sources when the shortest source [stops](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping).
+
 *Properties:*
 
 |Name                 |Intent                                                                         |
