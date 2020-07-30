@@ -1,6 +1,6 @@
 `vinyl_loop(intro, loop, outro)`
 
-**Returns:** [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) struct
+**Returns:** [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) pattern struct
 
 |Argument|Name   |Purpose|
 |--------|-------|-------|
