@@ -8,7 +8,7 @@
 
 [Source](https://github.com/JujuAdams/vinyl/wiki/Source)
 
-[Template](https://github.com/JujuAdams/vinyl/wiki/Template)
+[Pattern](https://github.com/JujuAdams/vinyl/wiki/Pattern)
 
 [Sound Instance](https://github.com/JujuAdams/vinyl/wiki/Sound-Instance)
 
@@ -16,12 +16,12 @@
 
 -----
 
-*Templates*
+*Patterns*
 
-[Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Template)
+[Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern)
 
-[Random](https://github.com/JujuAdams/vinyl/wiki/Random-Template)
+[Random](https://github.com/JujuAdams/vinyl/wiki/Random-Pattern)
 
-[Queue](https://github.com/JujuAdams/vinyl/wiki/Queue-Template)
+[Queue](https://github.com/JujuAdams/vinyl/wiki/Queue-Pattern)
 
-[Multi](https://github.com/JujuAdams/vinyl/wiki/Multi-Template)
+[Multi](https://github.com/JujuAdams/vinyl/wiki/Multi-Pattern)
