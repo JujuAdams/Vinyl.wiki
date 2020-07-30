@@ -17,4 +17,4 @@
 |`playing_index`      |The index of `sources[]` that is currently playing                             |
 |`loop`               |Whether the queue starts playing the first source in its `sources` array when the final source has finished playing|
 |`pops`               |Whether the queue pops a source from its `sources` array when the source stops playing<br>*(This behaviour will force *`loop`* to *`false`*)*|
-|`loop_last_source`  |When set to `true`, the queue will loop a source if it is the only source in the `sources` array<br>*(This behaviour will force *`loop`* to *`false`* and *`pops`* to *`true`*)*|
+|`loop_last_source`  |When set to `true`, the queue will loop a source if it is the only source in the `sources` array<br>*(This behaviour will force *`loop`* to *`true`* and *`pops`* to *`true`*)*|
