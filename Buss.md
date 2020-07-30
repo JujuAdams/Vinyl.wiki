@@ -16,3 +16,15 @@ Busses are created using [`vinyl_buss_create()`](https://github.com/JujuAdams/vi
 |`<childBuss1>{}`|                                                                             |
 |`<childBuss2>{}`|                                                                             |
 |...             |...                                                                          |
+
+&nbsp;
+
+If [`vinyl_buss_create()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_create) is called in the scope of another buss struct, the new buss will be treated as a child of the scoped buss. If a buss is created outside the scope of a buss struct then the new buss will be parented to the default `"master"` buss.
+
+```GML
+with(vinyl_buss_create("sound effect")) //This buss is a child of "master"
+{
+    //These two buss are children of "sound effect"
+    vinyl_buss_create("footsteps");
+    vinyl_buss_create("narration");
+}
