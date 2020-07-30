@@ -8,6 +8,8 @@ If you want to synchronize playback of all [sources](https://github.com/JujuAdam
 
 A multi pattern is considered ["stopping"](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping) when *all* child sources are either [stopping](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping) or [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished). A multi pattern is considered ["finished"](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished) when *all* child sources have [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished)
 
+&nbsp;
+
 *Properties:*
 
 |Name                 |Intent                                                                         |
