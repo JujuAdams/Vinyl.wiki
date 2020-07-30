@@ -1,12 +1,11 @@
-`vinyl_random(name, source, ...)`
+`vinyl_random(source, ...)`
 
 **Returns:** [Random](https://github.com/JujuAdams/vinyl/wiki/Random-Pattern) struct
 
 |Argument|Name      |Purpose|
 |--------|----------|-------|
-|0       |`name`    |       |
-|1       |`source`  |       |
-|[2]     |`[source]`|       |
+|0       |`source`  |       |
+|[1]     |`[source]`|       |
 |...     |...       |...    |
 
 Defines a [Random](https://github.com/JujuAdams/vinyl/wiki/Random-Pattern) pattern.
