@@ -19,7 +19,8 @@
 - [`vinyl_play(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play)
 - [`vinyl_stop(soundInstance/buss)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop)
 - [`vinyl_stop_now(soundInstance/buss)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop_now)
-- [`vinyl_is_stopped(soundInstance/buss)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopped)
+- [`vinyl_is_stopping(soundInstance/buss)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping)
+- [`vinyl_is_finished(soundInstance/buss)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished)
 
 *Busses*
 
