@@ -33,8 +33,8 @@ The global struct `vinyl_lib` exists for you to more conveniently store your pat
 vinyl_lib.footstep = vinyl_random(snd_step_0, snd_step_1, snd_step_2);
 
 //Set the footstep pitch to vary between 0.9 and 1.1
-vinyl_lib.footstep.pitch_variance_min = -0.1;
-vinyl_lib.footstep.pitch_variance_max =  0.1;
+vinyl_lib.footstep.pitch_vary_min = -0.1;
+vinyl_lib.footstep.pitch_vary_max =  0.1;
 
 //// Step Event of a character
 //If the player is holding the left or right arrow key...
