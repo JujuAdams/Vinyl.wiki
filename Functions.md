@@ -6,6 +6,7 @@
 *System*
 
 - [`vinyl_system_end_step()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_end_step)
+- [`is_vinyl_sound_instance()`](https://github.com/JujuAdams/vinyl/wiki/is_vinyl_sound_instance)
 
 *Patterns*
 
