@@ -10,9 +10,9 @@
 - [`vinyl_system_export()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_export)
 - [`vinyl_system_import(string)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_import)
 
-*Templates*
+*Patterns*
 
-- [`vinyl_template_blend(name, parameterName, animationCurve, source1, source2, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_template_blend)
+- [`vinyl_blend(name, parameterName, animationCurve, source1, source2, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_blend)
 
 *Playback*
 
