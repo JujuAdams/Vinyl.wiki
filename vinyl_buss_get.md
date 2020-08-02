@@ -1,4 +1,4 @@
-`vinyl_buss_get(groupName)`
+`vinyl_buss_get(bussName)`
 
 **Returns:** [Buss](https://github.com/JujuAdams/vinyl/wiki/Buss) struct
 
