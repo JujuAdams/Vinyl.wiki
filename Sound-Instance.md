@@ -13,3 +13,5 @@ A **Sound Instance** is a struct that Vinyl creates to keep track of what audio 
 |`pitch`              |Pitch for playback                                                             |
 |`pitch_target`       |Target pitch to interpolate towards                                            |
 |`pitch_rate`         |Rate of change for the above interpolation (pitch units per second)            |
+|`time_fade_in`       |Time taken to fade the pattern in (in milliseconds)<br>Use `undefined` or a negative number for no fade in |
+|`time_fade_out`      |Time taken to fade the pattern in (in milliseconds)<br>Use `undefined` or a negative number for no fade out|
