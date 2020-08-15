@@ -13,7 +13,7 @@ All patterns contain the following basic properties, in addition to properties s
 
 |Name                 |Intent                                                                         |
 |---------------------|-------------------------------------------------------------------------------|
-|`buss`               |[Buss](https://github.com/JujuAdams/vinyl/wiki/Buss) for playback<br>If this variable isn't set, then the pattern's parent's buss will be used instead. If the pattern has no parent, `"master"` buss will be used        |
+|`buss`               |[Buss](https://github.com/JujuAdams/vinyl/wiki/Buss) for playback. Defaults to `"master"` buss. This property is inherited by child patterns and overwrites the buss used for all child patterns|
 |`gain`               |Base gain                                                                      |
 |`gain_vary_min`  |Lower bound of gain variation (relative to `gain`)                             |
 |`gain_vary_max`  |Upper bound of gain variation (relative to `gain`)                             |
