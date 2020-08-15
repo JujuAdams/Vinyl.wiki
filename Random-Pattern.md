@@ -10,4 +10,4 @@ The `loop` property determines whether a Random pattern will play their randomiz
 |---------------------|-------------------------------------------------------------------------------|
 |[**Common**](Pattern)|[Shared properties across all patterns](Pattern)                               |
 |**Specific**         |                                                                               |
-|`loop`               |Whether the pattern loops                                                      |
+|None                 |                                                                               |
