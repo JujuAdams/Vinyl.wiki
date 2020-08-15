@@ -10,5 +10,4 @@ The `loop` property determines whether a Random pattern will play their randomiz
 |---------------------|-------------------------------------------------------------------------------|
 |[**Common**](Pattern)|[Shared properties across all patterns](Pattern)                               |
 |**Specific**         |                                                                               |
-|`sources[]`          |Array of [sources](https://github.com/JujuAdams/Vinyl/wiki/Source) to choose from           |
 |`loop`               |Whether the pattern loops                                                      |
