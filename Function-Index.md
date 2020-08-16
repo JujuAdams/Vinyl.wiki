@@ -1,10 +1,10 @@
 ### [System](Functions-(System))
 
-- [`__vinyl_config()`](https://github.com/JujuAdams/vinyl/wiki/__vinyl_config)
-- [`vinyl_global_asset_gain(asset, gain)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_global_asset_gain)
-- [`vinyl_system_end_step()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_end_step)
-- [`is_vinyl_sound_instance()`](https://github.com/JujuAdams/vinyl/wiki/is_vinyl_sound_instance)
-- [`is_vinyl_pattern()`](https://github.com/JujuAdams/vinyl/wiki/is_vinyl_pattern)
+- [`__vinyl_config()`](Functions-(System)#__vinyl_config)
+- [`vinyl_global_asset_gain(asset, gain)`](Functions-(System)#vinyl_global_asset_gainasset-gain)
+- [`vinyl_system_end_step()`](Functions-(System)#vinyl_system_end_step)
+- [`is_vinyl_sound_instance()`](Functions-(System)#is_vinyl_sound_instancevalue)
+- [`is_vinyl_pattern()`](Functions-(System)#is_vinyl_patternvalue)
 
 ### [Patterns](Functions-(Patterns))
 
