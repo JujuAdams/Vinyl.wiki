@@ -10,7 +10,7 @@ In normal operation, [sources](Source) will be played from the `0`th index to th
 |---------------------|--------------------------------------------------------------------------------------|
 |[**Common**](Pattern)|[Shared properties across all patterns](Pattern)                               |
 |**Specific**         |                                                                               |
-|`sources[]`          |Array of [sources](https://github.com/JujuAdams/Vinyl/wiki/Source)             |
+|`sources[]`          |Array of [sources](Source)             |
 |`playing_index`      |The index of `sources[]` that is currently playing                             |
 |`loop`               |When set to `true`, the queue will start playing the first source in its `sources` array when the final source has [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished) or is [stopping](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping)|
 |`pops`               |When set to `true`, the queue will remove a [source](https://github.com/JujuAdams/Vinyl/wiki/Source) from its `sources` array when the [source](https://github.com/JujuAdams/Vinyl/wiki/Source) has [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished) or is [stopping](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping)|
