@@ -1,1 +1,1 @@
--
+Vinyl is good. You should use it.
