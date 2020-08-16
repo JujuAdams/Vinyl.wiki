@@ -20,7 +20,7 @@ The sound instance is played in the buss defined by the template. If no buss is 
 |--------|--------------------|--------------------------------------------------------------------------------------------|
 |0       |`soundInstance/buss`|Sound to stop playing. If a [buss](Buss) is specified, all child sounds/busses will also be stopped.|
 
-In contrast to [`vinyl_stop_now()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop_now), this function will not necessarily immediately stop playback. For [sound instances](Sound-Instance) with a fade out configured or [Loop](Loop-Pattern) patterns that have an `outro`, a sound will continuining playing after `vinyl_stop()` is called. You can check to see if a sound is stopping by calling [`vinyl_is_stopping()`](vinyl_is_stopping). Once a sound has totally finished all playback, it is considered "finished" and [`vinyl_is_finished()`](vinyl_is_finished) will now return `true`.
+In contrast to [`vinyl_stop_now()`](Functions-(Playback)#vinyl_stop_nowsoundinstancebuss), this function will not necessarily immediately stop playback. For [sound instances](Sound-Instance) with a fade out configured or [Loop](Loop-Pattern) patterns that have an `outro`, a sound will continuining playing after `vinyl_stop()` is called. You can check to see if a sound is stopping by calling [`vinyl_is_stopping()`](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss). Once a sound has totally finished all playback, it is considered "finished" and [`vinyl_is_finished()`](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss) will now return `true`.
 
 *N.B. A sound cannot be "stopping" and "finished" at the same time - it is one or the other.*
 
