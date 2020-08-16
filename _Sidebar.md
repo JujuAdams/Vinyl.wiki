@@ -1,27 +1,27 @@
-[Home](https://github.com/JujuAdams/vinyl/wiki)
+[Home](Home)
 
-[Functions](https://github.com/JujuAdams/vinyl/wiki/Functions)
+[Function Index](Function-Index)
 
 -----
 
 *Concepts*
 
-[Source](https://github.com/JujuAdams/vinyl/wiki/Source)
+[Source](Source)
 
-[Pattern](https://github.com/JujuAdams/vinyl/wiki/Pattern)
+[Pattern](Pattern)
 
-[Sound Instance](https://github.com/JujuAdams/vinyl/wiki/Sound-Instance)
+[Sound Instance](Sound-Instance)
 
-[Buss](https://github.com/JujuAdams/vinyl/wiki/Buss)
+[Buss](Buss)
 
 -----
 
 *Patterns*
 
-[Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern)
+[Loop](Loop-Pattern)
 
-[Random](https://github.com/JujuAdams/vinyl/wiki/Random-Pattern)
+[Random](Random-Pattern)
 
-[Queue](https://github.com/JujuAdams/vinyl/wiki/Queue-Pattern)
+[Queue](Queue-Pattern)
 
-[Multi](https://github.com/JujuAdams/vinyl/wiki/Multi-Pattern)
+[Multi](Multi-Pattern)
