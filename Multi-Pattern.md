@@ -16,6 +16,5 @@ A multi pattern is considered ["stopping"](https://github.com/JujuAdams/vinyl/wi
 |---------------------|-------------------------------------------------------------------------------|
 |[**Common**](Pattern)|[Shared properties across all patterns](Pattern)                               |
 |**Specific**         |                                                                               |
-|`sources[]`          |Array of [sources](https://github.com/JujuAdams/Vinyl/wiki/Source) to play simultneously                                                              |
 |`synchronize`        |Whether [sources](https://github.com/JujuAdams/Vinyl/wiki/Source) should have their playback synchronized                        |
 |`loop`               |Whether the pattern loops. With `synchronize` set to `true`, every [source](https://github.com/JujuAdams/Vinyl/wiki/Source) will replay at the same time. With `synchronize` set to `false` each [source](https://github.com/JujuAdams/Vinyl/wiki/Source) loops individually                                                     |
