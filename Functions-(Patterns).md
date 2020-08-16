@@ -10,7 +10,7 @@
 
 Defines a [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern) pattern. This type of pattern loops the given [source](https://github.com/JujuAdams/vinyl/wiki/Source) and will bookend the loop with an intro and/or outro.
 
-*N.B. The `intro` and `outro` [sources](https://github.com/JujuAdams/vinyl/wiki/Source) will **never loop** even if they have their `loop` property set to `true` or they're wrapped in `vinyl_loop()`*
+*N.B. The `intro` and `outro` [sources](Source) should never be set to loop otherwise this pattern will fail to execute properly.*
 
 Alternatively, only one argument can be provided to this function to loop a single [source](https://github.com/JujuAdams/vinyl/wiki/Source) without an intro or outro. This is conceptually the same as executing `vinyl_loop(undefined, source, undefined)`.
 
