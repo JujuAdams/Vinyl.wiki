@@ -4,4 +4,4 @@
 
 &nbsp;
 
-This library is currently being built and designed. Head over to the [Functions](https://github.com/JujuAdams/vinyl/wiki/Functions) page to see what's in store.
+This library is currently being built and designed. Head over to the [Function Index](Function-Index) page to see what's in store.
