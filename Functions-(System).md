@@ -14,19 +14,6 @@ This script holds a number of macros that customise the behaviour of Vinyl. `__v
 
 &nbsp;
 
-### `vinyl_global_asset_gain(asset, gain)`
-
-**Returns:** N/A (`undefined`)
-
-|Argument|Name   |Purpose                                                                                          |
-|--------|-------|-------------------------------------------------------------------------------------------------|
-|0       |`asset`|[GameMaker audio asset](https://manual.yoyogames.com/#t=The_Asset_Editors%2FSounds.htm) to target|
-|1       |`gain` |Global gain value to set for the provided asset                                                  |
-
-&nbsp;
-
-&nbsp;
-
 ### `vinyl_system_end_step()`
 
 **Returns:** N/A (`undefined`)
@@ -60,3 +47,16 @@ Must be called once every frame in the [End Step](https://manual.yoyogames.com/#
 |Argument|Name   |Purpose       |
 |--------|-------|--------------|
 |0       |`value`|Value to check|
+
+&nbsp;
+
+&nbsp;
+
+### `vinyl_global_asset_gain(asset, gain)`
+
+**Returns:** N/A (`undefined`)
+
+|Argument|Name   |Purpose                                                                                          |
+|--------|-------|-------------------------------------------------------------------------------------------------|
+|0       |`asset`|[GameMaker audio asset](https://manual.yoyogames.com/#t=The_Asset_Editors%2FSounds.htm) to target|
+|1       |`gain` |Global gain value to set for the provided asset                                                  |
