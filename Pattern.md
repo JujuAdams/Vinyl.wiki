@@ -1,11 +1,11 @@
 **Patterns** represent different kinds of logic that Vinyl can use to play sounds. Patterns are designed to be defined once at the start of the game and then reused throughout the game. There are four kinds of pattern:
 
-1. [Loop](https://github.com/JujuAdams/vinyl/wiki/Loop-Pattern)
-2. [Random](https://github.com/JujuAdams/vinyl/wiki/Random-Pattern)
-3. [Queue](https://github.com/JujuAdams/vinyl/wiki/Queue-Pattern)
-4. [Multi](https://github.com/JujuAdams/vinyl/wiki/Multi-Pattern)
+1. [Loop](Loop-Pattern)
+2. [Random](Random-Pattern)
+3. [Queue](Queue-Pattern)
+4. [Multi](Multi-Pattern)
 
-As described on the [Source](https://github.com/JujuAdams/vinyl/wiki/Source) page, patterns can be used as sources and, as such, patterns can be nested inside other patterns. Please read the [Source](https://github.com/JujuAdams/vinyl/wiki/Source) page for more information and examples on using patterns in creative ways.
+As described on the [Source](Source) page, patterns can be used as sources and, as such, patterns can be nested inside other patterns. Please read the [Source](Source) page for more information and examples on using patterns in creative ways.
 
 &nbsp;
 
@@ -13,7 +13,7 @@ All patterns contain the following basic properties, in addition to properties s
 
 |Name                 |Intent                                                                         |
 |---------------------|-------------------------------------------------------------------------------|
-|`buss_name`          |Name of the [buss](https://github.com/JujuAdams/vinyl/wiki/Buss) for playback. Defaults to `"master"` buss. This property is inherited by child patterns and overwrites the buss used for all child patterns|
+|`buss_name`          |Name of the [buss](Buss) for playback. Defaults to `"master"` buss. This property is inherited by child patterns and overwrites the buss used for all child patterns|
 |`gain`               |Base gain                                                                      |
 |`gain_vary_min`  |Lower bound of gain variation (relative to `gain`)                             |
 |`gain_vary_max`  |Upper bound of gain variation (relative to `gain`)                             |
@@ -25,7 +25,7 @@ All patterns contain the following basic properties, in addition to properties s
 
 &nbsp;
 
-The global struct `vinyl_lib` exists for you to more conveniently store your patterns for access across a project. Only patterns that have been stored in `vinyl_lib` will be serialised when using [`vinyl_system_export()`](https://github.com/JujuAdams/vinyl/wiki/vinyl_system_export).
+The global struct `vinyl_lib` exists for you to more conveniently store your patterns for access across a project.
 
 ```GML
 //// Game Start
