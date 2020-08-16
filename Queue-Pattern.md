@@ -13,5 +13,5 @@ In normal operation, [sources](Source) will be played from the `0`th index to th
 |`sources[]`          |Array of [sources](Source)             |
 |`playing_index`      |The index of `sources[]` that is currently playing                             |
 |`loop`               |When set to `true`, the queue will start playing the first source in its `sources` array when the final source has [finished](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss) or is [stopping](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss)|
-|`pops`               |When set to `true`, the queue will remove a [source](Source) from its `sources` array when the [source](https://github.com/JujuAdams/Vinyl/wiki/Source) has [finished](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss) or is [stopping](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss)|
+|`pops`               |When set to `true`, the queue will remove a [source](Source) from its `sources` array when the [source](Source) has [finished](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss) or is [stopping](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss)|
 |`loop_on_last`       |When set to `true`, the queue will loop a [source](Source) if it is the only member of the `sources` array|
