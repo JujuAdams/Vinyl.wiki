@@ -50,7 +50,7 @@ In contrast to [`vinyl_stop()`](Functions-(Playback)#vinyl_stopsoundinstancebuss
 |--------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------|
 |0       |`soundInstance/buss`|Sound to target. If a [buss](Buss) is specified, this function will return `true` only if *all* child sounds/busses are stopping|
 
-A sound is considering "stopping" when [`vinyl_stop()`](vinyl_stop) is called for it or its parent. Once a sound has finished fading out (or the outro has been played for [Loop](Loop-Pattern) patterns) then the sound is considered ["finished"](vinyl_is_finished). If a sound has no fade out or `outro` then it'll finish immediately.
+A sound is considering "stopping" when [`vinyl_stop()`](vinyl_stop) is called for it or its parent. Once a sound has finished fading out (or the outro has been played for [Loop](Loop-Pattern) patterns) then the sound is considered ["finished"](Functions-(Playback)#vinyl_stopsoundinstancebuss). If a sound has no fade out or `outro` then it'll finish immediately.
 
 *N.B. A sound cannot be "stopping" and "finished" at the same time - it is one or the other.*
 
@@ -68,6 +68,6 @@ A sound is considering "stopping" when [`vinyl_stop()`](vinyl_stop) is called fo
 
 A sound is considered "finished" once all playback has ended. If a sound is fading out or an [outro](Loop-Pattern) is playing, the sound is **not** considered finished.
 
-Between [`vinyl_stop()`](vinyl_stop) being called and a sound completely finishing playback, the sound is considered ["stopping"](vinyl_is_stopping). If a sound has no fade out or `outro` then it'll finish immediately.
+Between [`vinyl_stop()`](Functions-(Playback)#vinyl_stop_nowsoundinstancebuss) being called and a sound completely finishing playback, the sound is considered ["stopping"](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss). If a sound has no fade out or `outro` then it'll finish immediately.
 
 *N.B. A sound cannot be "stopping" and "finished" at the same time - it is one or the other.*
