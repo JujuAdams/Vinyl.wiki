@@ -1,10 +1,10 @@
 ### [System](Functions-(System))
 
 - [`__vinyl_config()`](Functions-(System)#__vinyl_config)
-- [`vinyl_global_asset_gain(asset, gain)`](Functions-(System)#vinyl_global_asset_gainasset-gain)
 - [`vinyl_system_end_step()`](Functions-(System)#vinyl_system_end_step)
 - [`is_vinyl_sound_instance()`](Functions-(System)#is_vinyl_sound_instancevalue)
 - [`is_vinyl_pattern()`](Functions-(System)#is_vinyl_patternvalue)
+- [`vinyl_global_asset_gain(asset, gain)`](Functions-(System)#vinyl_global_asset_gainasset-gain)
 
 ### [Patterns](Functions-(Patterns))
 
