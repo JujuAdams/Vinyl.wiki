@@ -17,14 +17,7 @@ with(vinyl_buss_create("sound effect")) //This buss is a child of "master"
 }
 ```
 
-The following buss names are forbidden:
- - `master`
- - `gain`
- - `gain_target`
- - `gain_rate`
- - `pitch`
- - `pitch_target`
- - `pitch_rate`
+The following buss names are forbidden: `master` `gain` `gain_target` `gain_rate` `pitch` `pitch_target` `pitch_rate` `__gain` `__pitch` `__old_gain` `__old_pitch`
 
 &nbsp;
 
