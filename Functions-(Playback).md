@@ -50,7 +50,7 @@ In contrast to [`vinyl_stop()`](Functions-(Playback)#vinyl_stopsoundinstancebuss
 |--------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------|
 |0       |`soundInstance/buss`|Sound to target. If a [buss](Buss) is specified, this function will return `true` only if *all* child sounds/busses are stopping|
 
-A sound is considering "stopping" when [`vinyl_stop()`](vinyl_stop) is called for it or its parent. Once a sound has finished fading out (or the outro has been played for [Loop](Loop-Pattern) patterns) then the sound is considered ["finished"](Functions-(Playback)#vinyl_stopsoundinstancebuss). If a sound has no fade out or `outro` then it'll finish immediately.
+A sound is considering "stopping" when [`vinyl_stop()`](Functions-(Playback)#vinyl_stopsoundinstancebuss) is called for it or its parent. Once a sound has finished fading out (or the outro has been played for [Loop](Loop-Pattern) patterns) then the sound is considered ["finished"](Functions-(Playback)#vinyl_stopsoundinstancebuss). If a sound has no fade out or `outro` then it'll finish immediately.
 
 *N.B. A sound cannot be "stopping" and "finished" at the same time - it is one or the other.*
 
