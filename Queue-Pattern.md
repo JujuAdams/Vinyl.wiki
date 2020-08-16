@@ -1,6 +1,6 @@
-A **Queue** pattern plays [sources](https://github.com/JujuAdams/vinyl/wiki/Source) in a particular order as defined by the `sources[]` property. The index of the current [source](https://github.com/JujuAdams/vinyl/wiki/Source) being played is given by `playing_index`. `playing_index` and `sources[]` can be manipulated for queue [sound instances](https://github.com/JujuAdams/vinyl/wiki/Sound-Instance) as well, though be careful you don't try to play [sources](https://github.com/JujuAdams/vinyl/wiki/Source) that don't exist!
+A **Queue** pattern plays [sources](Source) in a particular order as defined by the `sources[]` property. The index of the current [source](Source) being played is given by `playing_index`. `playing_index` and `sources[]` can be manipulated for queue [sound instances](Sound-Instance) as well, though be careful you don't try to play [sources](Source) that don't exist!
 
-In normal operation, [sources](https://github.com/JujuAdams/vinyl/wiki/Source) will be played from the `0`th index to the `n-1`th index. A [source](https://github.com/JujuAdams/vinyl/wiki/Source) will start playing when the previous [source](https://github.com/JujuAdams/vinyl/wiki/Source) being played is [stopping](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss). Queues can be set to `loop`, `pop`, or `loop_on_last` - see below for explanation.
+In normal operation, [sources](Source) will be played from the `0`th index to the `n-1`th index. A [source](Source) will start playing when the previous [source](Source) being played is [stopping](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss). Queues can be set to `loop`, `pop`, or `loop_on_last` - see below for explanation.
 
 &nbsp;
 
