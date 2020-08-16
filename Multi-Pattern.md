@@ -4,9 +4,9 @@ If `loop` is set to `true`, each **individual** [source](https://github.com/Juju
 
 If you want to synchronize playback of all [sources](https://github.com/JujuAdams/vinyl/wiki/Source) with a multi pattern, set `synchronize` to `true`. This ensures that the pattern's behaviour will be controlled by the **shortest** [source](https://github.com/JujuAdams/vinyl/wiki/Source). If two or more [sources](https://github.com/JujuAdams/vinyl/wiki/Source) have the exact same length, then the [source](https://github.com/JujuAdams/vinyl/wiki/Source) with the lower index in `sources[]` will be chosen as the "master" [source](https://github.com/JujuAdams/vinyl/wiki/Source).
 
-`synchronize` can also be used without `loop`. If `synchronize` is set to `true`, the multi pattern will [stop](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping) all child sources when the shortest source [stops](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping).
+`synchronize` can also be used without `loop`. If `synchronize` is set to `true`, the multi pattern will [stop](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss) all child sources when the shortest source [stops](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss).
 
-A multi pattern is considered ["stopping"](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping) when *all* child sources are either [stopping](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping) or [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished). A multi pattern is considered ["finished"](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished) when *all* child sources have [finished](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished)
+A multi pattern is considered ["stopping"](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss) when *all* child sources are either [stopping](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss) or [finished](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss). A multi pattern is considered ["finished"](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss) when *all* child sources have [finished](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss)
 
 &nbsp;
 
