@@ -8,10 +8,10 @@
 
 ### [Patterns](Functions-(Patterns))
 
-- [`vinyl_loop(intro, loop, outro)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_loop) or [`vinyl_loop(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_loop)
-- [`vinyl_random(source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_random)
-- [`vinyl_queue(source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_queue)
-- [`vinyl_multi(source, ...)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_multi)
+- [`vinyl_loop(intro, loop, outro)`](Functions-(Patterns)#vinyl_loopintro-loop-outro) or [`vinyl_loop(source)`](Functions-(Patterns)#vinyl_loopintro-loop-outro)
+- [`vinyl_random(source, ...)`](Functions-(Patterns)#vinyl_randomsource-)
+- [`vinyl_queue(source, ...)`](Functions-(Patterns)#vinyl_queuesource-)
+- [`vinyl_multi(source, ...)`](Functions-(Patterns)#vinyl_multisource-)
 
 ### [Playback](Functions-(Playback))
 
