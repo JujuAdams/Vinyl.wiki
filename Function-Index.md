@@ -15,11 +15,11 @@
 
 ### [Playback](Functions-(Playback))
 
-- [`vinyl_play(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_play)
-- [`vinyl_stop(soundInstance/buss)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop)
-- [`vinyl_stop_now(soundInstance/buss)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_stop_now)
-- [`vinyl_is_stopping(soundInstance/buss)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_stopping)
-- [`vinyl_is_finished(soundInstance/buss)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_is_finished)
+- [`vinyl_play(source)`](Functions-(Playback)#vinyl_playsource)
+- [`vinyl_stop(soundInstance/buss)`](Functions-(Playback)#vinyl_stopsoundinstancebuss)
+- [`vinyl_stop_now(soundInstance/buss)`](Functions-(Playback)#vinyl_stop_nowsoundinstancebuss)
+- [`vinyl_is_stopping(soundInstance/buss)`](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss)
+- [`vinyl_is_finished(soundInstance/buss)`](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss)
 
 ### [Busses](Functions-(Busses))
 
