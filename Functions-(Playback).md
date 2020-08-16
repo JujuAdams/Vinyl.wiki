@@ -36,7 +36,7 @@ In contrast to [`vinyl_stop_now()`](Functions-(Playback)#vinyl_stop_nowsoundinst
 |--------|--------------------|--------------------------------------------------------------------------------------------|
 |0       |`soundInstance/buss`|Sound to stop playing. If a [buss](Buss) is specified, all child sounds/busses will also be stopped.|
 
-In contrast to [`vinyl_stop()`](vinyl_stop), this function will stop the sound being played instantly. The sound will not fade out nor will an `outro` play if the sound was created from a [Loop](Loop-Pattern) pattern. Calling `vinyl_stop_now()` will set the sound to "finished" and [`vinyl_is_finished()`](vinyl_is_finished) will return `true`, but the sound is **not** considered ["stopping"](vinyl_is_stopping) and [`vinyl_is_stopping()`](vinyl_is_stopping) will return `false`.
+In contrast to [`vinyl_stop()`](Functions-(Playback)#vinyl_stopsoundinstancebuss), this function will stop the sound being played instantly. The sound will not fade out nor will an `outro` play if the sound was created from a [Loop](Loop-Pattern) pattern. Calling `vinyl_stop_now()` will set the sound to "finished" and [`vinyl_is_finished()`](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss) will return `true`, but the sound is **not** considered ["stopping"](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss) and [`vinyl_is_stopping()`](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss) will return `false`.
 
 &nbsp;
 
