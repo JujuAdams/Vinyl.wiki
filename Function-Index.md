@@ -23,5 +23,5 @@
 
 ### [Busses](Functions-(Busses))
 
-- [`vinyl_buss_create(bussName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_create)
-- [`vinyl_buss_get(bussName)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_buss_get)
+- [`vinyl_buss_create(bussName)`](Functions-(Busses)#vinyl_buss_createbussname)
+- [`vinyl_buss_get(bussName)`](Functions-(Busses)#vinyl_buss_getbussname)
