@@ -18,7 +18,7 @@ The following combinations of [sources](Source) are valid:
 |---------------------|-------------------------------------------------------------------------------|
 |[**Common**](Pattern)|[Shared properties across all patterns](Pattern)                               |
 |**Specific**         |                                                                               |
-|`intro`              |Intro [sources](Source)                                                        |
-|`loop`               |Loop [sources](Source)                                                         |
-|`outro`              |Outro [sources](Source)                                                        |
+|`intro`              |Intro [source](Source)                                                         |
+|`loop`               |Loop [source](Source)                                                          |
+|`outro`              |Outro [source](Source)                                                         |
 |`wait_to_play_outro` |When set to `false`, the pattern will not wait for the `loop` source to stop before playing the `outro` source|
