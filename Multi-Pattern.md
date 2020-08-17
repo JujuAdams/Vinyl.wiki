@@ -16,5 +16,6 @@ A multi pattern is considered ["stopping"](Functions-(Playback)#vinyl_is_stoppin
 |---------------------|-------------------------------------------------------------------------------|
 |[**Common**](Pattern)|[Shared properties across all patterns](Pattern)                               |
 |**Specific**         |                                                                               |
+|`sources[]`          |Array of [sources](Source)             |
 |`synchronize`        |Whether [sources](Source) should have their playback synchronized                        |
 |`loop`               |Whether the pattern loops. With `synchronize` set to `true`, every [source](Source) will replay at the same time. With `synchronize` set to `false` each [source](Source) loops individually                                                     |
