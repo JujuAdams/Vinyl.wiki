@@ -2,7 +2,7 @@ A **Buss** is a way of organising [sound instances](Sound-Instance) into groups 
 
 Busses can be nested inside each other. If the parent buss has its gain increased or decreased, child busses have their gains modified multiplicatively. Stopping a buss will stop all child busses too.
 
-A [pattern](Pattern) can have its `buss` property set so that any sound instances that are created using that pattern are automatically played in the given buss.
+A [pattern](Pattern) can have its `buss_name` property set so that any sound instances that are created using that pattern are automatically played in the given buss.
 
 Busses are created using [`vinyl_buss_create()`](Functions-(Busses)#vinyl_buss_createbussname) and can be retrieved with [`vinyl_buss_get()`](Functions-(Busses)#vinyl_buss_getbussname). Busses are intended to be set up once at the start of the game and not deleted thereafter (though properties of busses can be changed at will). The `"master"` buss is special, it always exists, and can be accessed using the global struct `vinyl_master` or `vinyl_buss_get("master")`.
 
