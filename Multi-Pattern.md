@@ -6,7 +6,7 @@ If you want to synchronize playback of all [sources](Source) with a multi patter
 
 `synchronize` can also be used without `loop`. If `synchronize` is set to `true`, the multi pattern will [stop](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss) all child sources when the shortest source [stops](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss).
 
-A multi pattern is considered ["stopping"](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss) when *at least* one child source is [stopping](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss) and *all* child sources are either [stopping](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss) or [finished](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss). A multi pattern is considered ["finished"](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss) when *all* child sources have [finished](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss)
+A multi pattern is considered ["stopping"](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss) when *at least* one child source is [stopping](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss) and *all* child sources are either [stopping](Functions-(Playback)#vinyl_is_stoppingsoundinstancebuss) or [finished](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss). A multi pattern is considered ["finished"](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss) when *all* child sources have [finished](Functions-(Playback)#vinyl_is_finishedsoundinstancebuss).
 
 &nbsp;
 
