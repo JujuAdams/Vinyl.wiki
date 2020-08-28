@@ -25,8 +25,8 @@
 
 *Triggers*
 
-- [`vinyl_trigger_time(source, newSourceName, time, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_trigger_time)
-- [`vinyl_trigger_bpm(source, newSourceName, offset, bpm, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_trigger_bpm)
+- [`vinyl_trigger_time(source, time, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_trigger_time)
+- [`vinyl_trigger_bpm(source, offset, bpm, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_trigger_bpm)
 - [`vinyl_trigger_stopped(source, newSourceName, scope, function)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_trigger_stopped)
 - [`vinyl_trigger_destroy(source)`](https://github.com/JujuAdams/vinyl/wiki/vinyl_trigger_destroy)
 
