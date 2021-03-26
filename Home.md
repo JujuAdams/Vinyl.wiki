@@ -1,6 +1,6 @@
 <h1 align="center">The Vinyl Wiki</h1>
 
-<p align="center">v1.0.0</p>
+<p align="center">v1.0.3</p>
 
 &nbsp;
 
