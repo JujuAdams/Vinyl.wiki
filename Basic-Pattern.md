@@ -1,4 +1,4 @@
-A **Basic** pattern exists as the simplest possible source - it just plays the audio asset!
+A **Basic** pattern exists as the simplest possible source - it just plays an audio asset!
 
 &nbsp;
 
