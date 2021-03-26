@@ -1,9 +1,10 @@
-**Patterns** represent different kinds of logic that Vinyl can use to play sounds. Patterns are designed to be defined once at the start of the game and then reused throughout the game. There are four kinds of pattern:
+**Patterns** represent different kinds of logic that Vinyl can use to play sounds. Patterns are designed to be defined once at the start of the game and then reused throughout the game. There are five kinds of pattern:
 
-1. [Loop](Loop-Pattern)
-2. [Random](Random-Pattern)
-3. [Queue](Queue-Pattern)
-4. [Multi](Multi-Pattern)
+1. [Basic](Basic-Pattern)
+2. [Loop](Loop-Pattern)
+3. [Random](Random-Pattern)
+4. [Queue](Queue-Pattern)
+5. [Multi](Multi-Pattern)
 
 As described on the [Source](Source) page, patterns can be used as sources and, as such, patterns can be nested inside other patterns. Please read the [Source](Source) page for more information and examples on using patterns in creative ways.
 
