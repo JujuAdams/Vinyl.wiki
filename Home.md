@@ -4,4 +4,4 @@
 
 &nbsp;
 
-**Vinyl** is a modular audio system for GameMaker Studio 2 that makes complex soundscapes easier to build. This wiki will help you understand [Vinyl's API](Function-Index) and allow you to get the most out of the library.
+**Vinyl** is a modular audio system for GameMaker Studio 2.3 that makes complex soundscapes easier to build. This wiki will help you understand [Vinyl's API](Function-Index) and allow you to get the most out of the library.
