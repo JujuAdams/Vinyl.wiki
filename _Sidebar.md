@@ -18,6 +18,8 @@
 
 *Patterns*
 
+[Basic](Basic-Pattern)
+
 [Loop](Loop-Pattern)
 
 [Random](Random-Pattern)
