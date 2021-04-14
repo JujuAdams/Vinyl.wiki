@@ -12,8 +12,6 @@
 
 [Sound Instance](Sound-Instance)
 
-[Buss](Buss)
-
 -----
 
 *Patterns*
