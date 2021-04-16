@@ -1,3 +1,5 @@
+### This library is currently on hiatus and will not receive updates or patches.
+
 <h1 align="center">The Vinyl Wiki</h1>
 
 <p align="center">v1.0.3</p>
