@@ -1,1 +1,1 @@
-[@jujuadams](https://www.jujuadams.com/) 2020
+[@jujuadams](https://www.jujuadams.com/) 2021 **This library is currently on hiatus and will not receive updates or patches.**
