@@ -1,1 +1,1 @@
-[@jujuadams](https://www.jujuadams.com/) 2021 **This library is currently on hiatus and will not receive updates or patches.**
+[@jujuadams](https://www.jujuadams.com/) 2021 **This wiki is out of date. Do not use. It is being kept alive for posterity only.**
